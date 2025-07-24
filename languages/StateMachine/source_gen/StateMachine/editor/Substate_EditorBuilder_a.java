@@ -33,6 +33,18 @@ import jetbrains.mps.lang.editor.cellProviders.SReferenceCellProvider;
 import jetbrains.mps.editor.runtime.impl.CellUtil;
 import jetbrains.mps.nodeEditor.cellMenu.SReferenceSubstituteInfo;
 import jetbrains.mps.lang.core.behavior.LinkAttribute__BehaviorDescriptor;
+import jetbrains.mps.nodeEditor.cellProviders.CellProviderWithRole;
+import jetbrains.mps.lang.editor.cellProviders.RefCellCellProvider;
+import jetbrains.mps.nodeEditor.cellProviders.AbstractCellListHandler;
+import jetbrains.mps.lang.editor.cellProviders.RefNodeListHandler;
+import org.jetbrains.mps.openapi.language.SContainmentLink;
+import org.jetbrains.mps.openapi.language.SAbstractConcept;
+import jetbrains.mps.openapi.editor.menus.transformation.SNodeLocation;
+import jetbrains.mps.openapi.editor.cells.DefaultSubstituteInfo;
+import jetbrains.mps.nodeEditor.cellMenu.SEmptyContainmentSubstituteInfo;
+import jetbrains.mps.nodeEditor.cellMenu.SChildSubstituteInfo;
+import jetbrains.mps.openapi.editor.cells.CellActionType;
+import jetbrains.mps.nodeEditor.cellActions.CellAction_DeleteNode;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 import org.jetbrains.mps.openapi.language.SConcept;
 
@@ -68,6 +80,17 @@ import org.jetbrains.mps.openapi.language.SConcept;
     editorCell.addEditorCell(createConstant_5());
     editorCell.addEditorCell(createCollection_6());
     editorCell.addEditorCell(createConstant_7());
+    editorCell.addEditorCell(createCollection_7());
+    editorCell.addEditorCell(createConstant_9());
+    editorCell.addEditorCell(createCollection_8());
+    editorCell.addEditorCell(createCollection_11());
+    editorCell.addEditorCell(createConstant_11());
+    editorCell.addEditorCell(createCollection_12());
+    editorCell.addEditorCell(createConstant_12());
+    editorCell.addEditorCell(createCollection_15());
+    editorCell.addEditorCell(createConstant_14());
+    editorCell.addEditorCell(createCollection_16());
+    editorCell.addEditorCell(createConstant_15());
     return editorCell;
   }
   private EditorCell createCollection_1() {
@@ -477,6 +500,562 @@ import org.jetbrains.mps.openapi.language.SConcept;
     editorCell.setDefaultText("");
     return editorCell;
   }
+  private EditorCell createCollection_7() {
+    EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Horizontal());
+    editorCell.setCellId("Collection_fclqx9_i0");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.SELECTABLE, false);
+    editorCell.getStyle().putAll(style);
+    editorCell.addEditorCell(createIndentCell_9());
+    editorCell.addEditorCell(createIndentCell_10());
+    editorCell.addEditorCell(createConstant_8());
+    return editorCell;
+  }
+  private EditorCell createIndentCell_9() {
+    EditorCell_Indent editorCell = new EditorCell_Indent(getEditorContext(), myNode);
+    return editorCell;
+  }
+  private EditorCell createIndentCell_10() {
+    EditorCell_Indent editorCell = new EditorCell_Indent(getEditorContext(), myNode);
+    return editorCell;
+  }
+  private EditorCell createConstant_8() {
+    EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "STATES:");
+    editorCell.setCellId("Constant_fclqx9_c8a");
+    editorCell.setDefaultText("");
+    return editorCell;
+  }
+  private EditorCell createConstant_9() {
+    EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "");
+    editorCell.setCellId("Constant_fclqx9_j0");
+    editorCell.setDefaultText("");
+    return editorCell;
+  }
+  private EditorCell createCollection_8() {
+    EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Indent());
+    editorCell.setCellId("Collection_fclqx9_k0");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.SELECTABLE, false);
+    editorCell.getStyle().putAll(style);
+    editorCell.addEditorCell(createIndentCell_11());
+    editorCell.addEditorCell(createCollection_9());
+    return editorCell;
+  }
+  private EditorCell createIndentCell_11() {
+    EditorCell_Indent editorCell = new EditorCell_Indent(getEditorContext(), myNode);
+    return editorCell;
+  }
+  private EditorCell createCollection_9() {
+    EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Vertical());
+    editorCell.setCellId("Collection_fclqx9_b01a");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.SELECTABLE, false);
+    editorCell.getStyle().putAll(style);
+    editorCell.setGridLayout(true);
+    editorCell.addEditorCell(createRefCell_3());
+    return editorCell;
+  }
+  private EditorCell createRefCell_3() {
+    CellProviderWithRole provider = new RefCellCellProvider(myNode, LINKS.region$i_Ao, CONCEPTS.StateMachine$G2, "region", getEditorContext()) {
+
+      @Override
+      protected EditorCell createRefCell(EditorContext context, SNode effectiveNode, SNode node) {
+        EditorCell cell = new Inline_Builder3(getEditorContext(), myNode, effectiveNode).createCell();
+        installDeleteActions_nullable_aggregation(cell);
+        return cell;
+      }
+    };
+    provider.setNoTargetText("<no region>");
+    EditorCell editorCell;
+    editorCell = provider.createEditorCell(getEditorContext());
+    if (editorCell.getSRole() == null) {
+      editorCell.setReferenceCell(true);
+      editorCell.setSRole(LINKS.region$i_Ao);
+    }
+    editorCell.setSubstituteInfo(provider.createDefaultSubstituteInfo());
+    SNode attributeConcept = provider.getRoleAttribute();
+    if (attributeConcept != null) {
+      EditorManager manager = EditorManager.getInstanceFromContext(getEditorContext());
+      return manager.createNodeRoleAttributeCell(attributeConcept, provider.getRoleAttributeKind(), editorCell);
+    } else
+    return editorCell;
+  }
+  /*package*/ static class Inline_Builder3 extends AbstractEditorBuilder {
+    @NotNull
+    private SNode myNode;
+    private SNode myReferencingNode;
+
+    /*package*/ Inline_Builder3(@NotNull EditorContext context, SNode referencingNode, @NotNull SNode node) {
+      super(context);
+      myReferencingNode = referencingNode;
+      myNode = node;
+    }
+
+    /*package*/ EditorCell createCell() {
+      return createCollection_10();
+    }
+
+    @NotNull
+    @Override
+    public SNode getNode() {
+      return myNode;
+    }
+
+    private EditorCell createCollection_10() {
+      EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Indent());
+      editorCell.setCellId("Collection_fclqx9_a0a1k0");
+      editorCell.addEditorCell(createRefNodeList_0());
+      return editorCell;
+    }
+    private EditorCell createRefNodeList_0() {
+      AbstractCellListHandler handler = new statesListHandler_fclqx9_a0a0b01a(myNode, getEditorContext());
+      EditorCell_Collection editorCell = handler.createCells(new CellLayout_Vertical(), false);
+      editorCell.setCellId("refNodeList_states");
+      editorCell.setSRole(handler.getElementSRole());
+      return editorCell;
+    }
+    private static class statesListHandler_fclqx9_a0a0b01a extends RefNodeListHandler {
+      @NotNull
+      private SNode myNode;
+
+      public statesListHandler_fclqx9_a0a0b01a(SNode ownerNode, EditorContext context) {
+        super(context, false);
+        myNode = ownerNode;
+      }
+
+      @NotNull
+      public SNode getNode() {
+        return myNode;
+      }
+      public SContainmentLink getSLink() {
+        return LINKS.states$9Vzo;
+      }
+      public SAbstractConcept getChildSConcept() {
+        return CONCEPTS.BaseState$sQ;
+      }
+
+      public EditorCell createNodeCell(SNode elementNode) {
+        EditorCell elementCell = getUpdateSession().updateChildNodeCell(elementNode);
+        installElementCellActions(elementNode, elementCell, false);
+        return elementCell;
+      }
+      public EditorCell createEmptyCell() {
+        getCellFactory().pushCellContext();
+        getCellFactory().setNodeLocation(new SNodeLocation.FromParentAndLink(statesListHandler_fclqx9_a0a0b01a.this.getNode(), LINKS.states$9Vzo));
+        try {
+          EditorCell emptyCell = null;
+          emptyCell = super.createEmptyCell();
+          installElementCellActions(null, emptyCell, true);
+          setCellContext(emptyCell);
+          return emptyCell;
+        } finally {
+          getCellFactory().popCellContext();
+        }
+      }
+
+      private static final Object OBJ = new Object();
+
+      public void installElementCellActions(SNode elementNode, EditorCell elementCell, boolean isEmptyCell) {
+        if (elementCell.getUserObject(AbstractCellListHandler.ELEMENT_CELL_COMPLETE_SET) == null) {
+          if (elementCell.getSubstituteInfo() == null || elementCell.getSubstituteInfo() instanceof DefaultSubstituteInfo) {
+            elementCell.putUserObject(AbstractCellListHandler.ELEMENT_CELL_COMPLETE_SET, OBJ);
+            elementCell.setSubstituteInfo((isEmptyCell ? new SEmptyContainmentSubstituteInfo(elementCell) : new SChildSubstituteInfo(elementCell)));
+          }
+        }
+        if (elementCell.getUserObject(AbstractCellListHandler.ELEMENT_CELL_DELETE_SET) == null) {
+          if (elementNode != null) {
+            elementCell.putUserObject(AbstractCellListHandler.ELEMENT_CELL_DELETE_SET, OBJ);
+            elementCell.setAction(CellActionType.DELETE, new CellAction_DeleteNode(elementNode, CellAction_DeleteNode.DeleteDirection.FORWARD));
+          }
+        }
+        if (elementCell.getUserObject(ELEMENT_CELL_BACKSPACE_SET) == null) {
+          if (elementNode != null) {
+            elementCell.putUserObject(ELEMENT_CELL_BACKSPACE_SET, OBJ);
+            elementCell.setAction(CellActionType.BACKSPACE, new CellAction_DeleteNode(elementNode, CellAction_DeleteNode.DeleteDirection.BACKWARD));
+          }
+        }
+        if (elementCell.getUserObject(AbstractCellListHandler.ELEMENT_CELL_ACTIONS_SET) == null) {
+          if (elementNode != null) {
+            elementCell.putUserObject(AbstractCellListHandler.ELEMENT_CELL_ACTIONS_SET, OBJ);
+          }
+        }
+      }
+    }
+  }
+  private EditorCell createCollection_11() {
+    EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Horizontal());
+    editorCell.setCellId("Collection_fclqx9_l0");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.SELECTABLE, false);
+    editorCell.getStyle().putAll(style);
+    editorCell.addEditorCell(createIndentCell_12());
+    editorCell.addEditorCell(createIndentCell_13());
+    editorCell.addEditorCell(createConstant_10());
+    return editorCell;
+  }
+  private EditorCell createIndentCell_12() {
+    EditorCell_Indent editorCell = new EditorCell_Indent(getEditorContext(), myNode);
+    return editorCell;
+  }
+  private EditorCell createIndentCell_13() {
+    EditorCell_Indent editorCell = new EditorCell_Indent(getEditorContext(), myNode);
+    return editorCell;
+  }
+  private EditorCell createConstant_10() {
+    EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "EVENTS:");
+    editorCell.setCellId("Constant_fclqx9_c11a");
+    editorCell.setDefaultText("");
+    return editorCell;
+  }
+  private EditorCell createConstant_11() {
+    EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "");
+    editorCell.setCellId("Constant_fclqx9_m0");
+    editorCell.setDefaultText("");
+    return editorCell;
+  }
+  private EditorCell createCollection_12() {
+    EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Indent());
+    editorCell.setCellId("Collection_fclqx9_n0");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.SELECTABLE, false);
+    editorCell.getStyle().putAll(style);
+    editorCell.addEditorCell(createIndentCell_14());
+    editorCell.addEditorCell(createCollection_13());
+    return editorCell;
+  }
+  private EditorCell createIndentCell_14() {
+    EditorCell_Indent editorCell = new EditorCell_Indent(getEditorContext(), myNode);
+    return editorCell;
+  }
+  private EditorCell createCollection_13() {
+    EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Vertical());
+    editorCell.setCellId("Collection_fclqx9_b31a");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.SELECTABLE, false);
+    editorCell.getStyle().putAll(style);
+    editorCell.addEditorCell(createRefCell_4());
+    return editorCell;
+  }
+  private EditorCell createRefCell_4() {
+    CellProviderWithRole provider = new RefCellCellProvider(myNode, LINKS.region$i_Ao, CONCEPTS.StateMachine$G2, "region", getEditorContext()) {
+
+      @Override
+      protected EditorCell createRefCell(EditorContext context, SNode effectiveNode, SNode node) {
+        EditorCell cell = new Inline_Builder4(getEditorContext(), myNode, effectiveNode).createCell();
+        installDeleteActions_nullable_aggregation(cell);
+        return cell;
+      }
+    };
+    provider.setNoTargetText("<no region>");
+    EditorCell editorCell;
+    editorCell = provider.createEditorCell(getEditorContext());
+    if (editorCell.getSRole() == null) {
+      editorCell.setReferenceCell(true);
+      editorCell.setSRole(LINKS.region$i_Ao);
+    }
+    editorCell.setSubstituteInfo(provider.createDefaultSubstituteInfo());
+    SNode attributeConcept = provider.getRoleAttribute();
+    if (attributeConcept != null) {
+      EditorManager manager = EditorManager.getInstanceFromContext(getEditorContext());
+      return manager.createNodeRoleAttributeCell(attributeConcept, provider.getRoleAttributeKind(), editorCell);
+    } else
+    return editorCell;
+  }
+  /*package*/ static class Inline_Builder4 extends AbstractEditorBuilder {
+    @NotNull
+    private SNode myNode;
+    private SNode myReferencingNode;
+
+    /*package*/ Inline_Builder4(@NotNull EditorContext context, SNode referencingNode, @NotNull SNode node) {
+      super(context);
+      myReferencingNode = referencingNode;
+      myNode = node;
+    }
+
+    /*package*/ EditorCell createCell() {
+      return createCollection_14();
+    }
+
+    @NotNull
+    @Override
+    public SNode getNode() {
+      return myNode;
+    }
+
+    private EditorCell createCollection_14() {
+      EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Indent());
+      editorCell.setCellId("Collection_fclqx9_a0a1n0");
+      editorCell.addEditorCell(createRefNodeList_1());
+      return editorCell;
+    }
+    private EditorCell createRefNodeList_1() {
+      AbstractCellListHandler handler = new eventsListHandler_fclqx9_a0a0b31a(myNode, getEditorContext());
+      EditorCell_Collection editorCell = handler.createCells(new CellLayout_Vertical(), false);
+      editorCell.setCellId("refNodeList_events");
+      editorCell.setSRole(handler.getElementSRole());
+      return editorCell;
+    }
+    private static class eventsListHandler_fclqx9_a0a0b31a extends RefNodeListHandler {
+      @NotNull
+      private SNode myNode;
+
+      public eventsListHandler_fclqx9_a0a0b31a(SNode ownerNode, EditorContext context) {
+        super(context, false);
+        myNode = ownerNode;
+      }
+
+      @NotNull
+      public SNode getNode() {
+        return myNode;
+      }
+      public SContainmentLink getSLink() {
+        return LINKS.events$1xjU;
+      }
+      public SAbstractConcept getChildSConcept() {
+        return CONCEPTS.Event$wQ;
+      }
+
+      public EditorCell createNodeCell(SNode elementNode) {
+        EditorCell elementCell = getUpdateSession().updateChildNodeCell(elementNode);
+        installElementCellActions(elementNode, elementCell, false);
+        return elementCell;
+      }
+      public EditorCell createEmptyCell() {
+        getCellFactory().pushCellContext();
+        getCellFactory().setNodeLocation(new SNodeLocation.FromParentAndLink(eventsListHandler_fclqx9_a0a0b31a.this.getNode(), LINKS.events$1xjU));
+        try {
+          EditorCell emptyCell = null;
+          emptyCell = super.createEmptyCell();
+          installElementCellActions(null, emptyCell, true);
+          setCellContext(emptyCell);
+          return emptyCell;
+        } finally {
+          getCellFactory().popCellContext();
+        }
+      }
+
+      private static final Object OBJ = new Object();
+
+      public void installElementCellActions(SNode elementNode, EditorCell elementCell, boolean isEmptyCell) {
+        if (elementCell.getUserObject(AbstractCellListHandler.ELEMENT_CELL_COMPLETE_SET) == null) {
+          if (elementCell.getSubstituteInfo() == null || elementCell.getSubstituteInfo() instanceof DefaultSubstituteInfo) {
+            elementCell.putUserObject(AbstractCellListHandler.ELEMENT_CELL_COMPLETE_SET, OBJ);
+            elementCell.setSubstituteInfo((isEmptyCell ? new SEmptyContainmentSubstituteInfo(elementCell) : new SChildSubstituteInfo(elementCell)));
+          }
+        }
+        if (elementCell.getUserObject(AbstractCellListHandler.ELEMENT_CELL_DELETE_SET) == null) {
+          if (elementNode != null) {
+            elementCell.putUserObject(AbstractCellListHandler.ELEMENT_CELL_DELETE_SET, OBJ);
+            elementCell.setAction(CellActionType.DELETE, new CellAction_DeleteNode(elementNode, CellAction_DeleteNode.DeleteDirection.FORWARD));
+          }
+        }
+        if (elementCell.getUserObject(ELEMENT_CELL_BACKSPACE_SET) == null) {
+          if (elementNode != null) {
+            elementCell.putUserObject(ELEMENT_CELL_BACKSPACE_SET, OBJ);
+            elementCell.setAction(CellActionType.BACKSPACE, new CellAction_DeleteNode(elementNode, CellAction_DeleteNode.DeleteDirection.BACKWARD));
+          }
+        }
+        if (elementCell.getUserObject(AbstractCellListHandler.ELEMENT_CELL_ACTIONS_SET) == null) {
+          if (elementNode != null) {
+            elementCell.putUserObject(AbstractCellListHandler.ELEMENT_CELL_ACTIONS_SET, OBJ);
+          }
+        }
+      }
+    }
+  }
+  private EditorCell createConstant_12() {
+    EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "");
+    editorCell.setCellId("Constant_fclqx9_o0");
+    editorCell.setDefaultText("");
+    return editorCell;
+  }
+  private EditorCell createCollection_15() {
+    EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Horizontal());
+    editorCell.setCellId("Collection_fclqx9_p0");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.SELECTABLE, false);
+    editorCell.getStyle().putAll(style);
+    editorCell.addEditorCell(createIndentCell_15());
+    editorCell.addEditorCell(createIndentCell_16());
+    editorCell.addEditorCell(createConstant_13());
+    return editorCell;
+  }
+  private EditorCell createIndentCell_15() {
+    EditorCell_Indent editorCell = new EditorCell_Indent(getEditorContext(), myNode);
+    return editorCell;
+  }
+  private EditorCell createIndentCell_16() {
+    EditorCell_Indent editorCell = new EditorCell_Indent(getEditorContext(), myNode);
+    return editorCell;
+  }
+  private EditorCell createConstant_13() {
+    EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "TRANSITIONS:");
+    editorCell.setCellId("Constant_fclqx9_c51a");
+    editorCell.setDefaultText("");
+    return editorCell;
+  }
+  private EditorCell createConstant_14() {
+    EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "");
+    editorCell.setCellId("Constant_fclqx9_q0");
+    editorCell.setDefaultText("");
+    return editorCell;
+  }
+  private EditorCell createCollection_16() {
+    EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Indent());
+    editorCell.setCellId("Collection_fclqx9_r0");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.SELECTABLE, false);
+    editorCell.getStyle().putAll(style);
+    editorCell.addEditorCell(createIndentCell_17());
+    editorCell.addEditorCell(createCollection_17());
+    return editorCell;
+  }
+  private EditorCell createIndentCell_17() {
+    EditorCell_Indent editorCell = new EditorCell_Indent(getEditorContext(), myNode);
+    return editorCell;
+  }
+  private EditorCell createCollection_17() {
+    EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Vertical());
+    editorCell.setCellId("Collection_fclqx9_b71a");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.SELECTABLE, false);
+    editorCell.getStyle().putAll(style);
+    editorCell.addEditorCell(createRefCell_5());
+    return editorCell;
+  }
+  private EditorCell createRefCell_5() {
+    CellProviderWithRole provider = new RefCellCellProvider(myNode, LINKS.region$i_Ao, CONCEPTS.StateMachine$G2, "region", getEditorContext()) {
+
+      @Override
+      protected EditorCell createRefCell(EditorContext context, SNode effectiveNode, SNode node) {
+        EditorCell cell = new Inline_Builder5(getEditorContext(), myNode, effectiveNode).createCell();
+        installDeleteActions_nullable_aggregation(cell);
+        return cell;
+      }
+    };
+    provider.setNoTargetText("<no region>");
+    EditorCell editorCell;
+    editorCell = provider.createEditorCell(getEditorContext());
+    if (editorCell.getSRole() == null) {
+      editorCell.setReferenceCell(true);
+      editorCell.setSRole(LINKS.region$i_Ao);
+    }
+    editorCell.setSubstituteInfo(provider.createDefaultSubstituteInfo());
+    SNode attributeConcept = provider.getRoleAttribute();
+    if (attributeConcept != null) {
+      EditorManager manager = EditorManager.getInstanceFromContext(getEditorContext());
+      return manager.createNodeRoleAttributeCell(attributeConcept, provider.getRoleAttributeKind(), editorCell);
+    } else
+    return editorCell;
+  }
+  /*package*/ static class Inline_Builder5 extends AbstractEditorBuilder {
+    @NotNull
+    private SNode myNode;
+    private SNode myReferencingNode;
+
+    /*package*/ Inline_Builder5(@NotNull EditorContext context, SNode referencingNode, @NotNull SNode node) {
+      super(context);
+      myReferencingNode = referencingNode;
+      myNode = node;
+    }
+
+    /*package*/ EditorCell createCell() {
+      return createCollection_18();
+    }
+
+    @NotNull
+    @Override
+    public SNode getNode() {
+      return myNode;
+    }
+
+    private EditorCell createCollection_18() {
+      EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Indent());
+      editorCell.setCellId("Collection_fclqx9_a0a1r0");
+      editorCell.addEditorCell(createRefNodeList_2());
+      return editorCell;
+    }
+    private EditorCell createRefNodeList_2() {
+      AbstractCellListHandler handler = new transitionsListHandler_fclqx9_a0a0b71a(myNode, getEditorContext());
+      EditorCell_Collection editorCell = handler.createCells(new CellLayout_Vertical(), false);
+      editorCell.setCellId("refNodeList_transitions");
+      editorCell.setSRole(handler.getElementSRole());
+      return editorCell;
+    }
+    private static class transitionsListHandler_fclqx9_a0a0b71a extends RefNodeListHandler {
+      @NotNull
+      private SNode myNode;
+
+      public transitionsListHandler_fclqx9_a0a0b71a(SNode ownerNode, EditorContext context) {
+        super(context, false);
+        myNode = ownerNode;
+      }
+
+      @NotNull
+      public SNode getNode() {
+        return myNode;
+      }
+      public SContainmentLink getSLink() {
+        return LINKS.transitions$1BDl;
+      }
+      public SAbstractConcept getChildSConcept() {
+        return CONCEPTS.Transition$Hs;
+      }
+
+      public EditorCell createNodeCell(SNode elementNode) {
+        EditorCell elementCell = getUpdateSession().updateChildNodeCell(elementNode);
+        installElementCellActions(elementNode, elementCell, false);
+        return elementCell;
+      }
+      public EditorCell createEmptyCell() {
+        getCellFactory().pushCellContext();
+        getCellFactory().setNodeLocation(new SNodeLocation.FromParentAndLink(transitionsListHandler_fclqx9_a0a0b71a.this.getNode(), LINKS.transitions$1BDl));
+        try {
+          EditorCell emptyCell = null;
+          emptyCell = super.createEmptyCell();
+          installElementCellActions(null, emptyCell, true);
+          setCellContext(emptyCell);
+          return emptyCell;
+        } finally {
+          getCellFactory().popCellContext();
+        }
+      }
+
+      private static final Object OBJ = new Object();
+
+      public void installElementCellActions(SNode elementNode, EditorCell elementCell, boolean isEmptyCell) {
+        if (elementCell.getUserObject(AbstractCellListHandler.ELEMENT_CELL_COMPLETE_SET) == null) {
+          if (elementCell.getSubstituteInfo() == null || elementCell.getSubstituteInfo() instanceof DefaultSubstituteInfo) {
+            elementCell.putUserObject(AbstractCellListHandler.ELEMENT_CELL_COMPLETE_SET, OBJ);
+            elementCell.setSubstituteInfo((isEmptyCell ? new SEmptyContainmentSubstituteInfo(elementCell) : new SChildSubstituteInfo(elementCell)));
+          }
+        }
+        if (elementCell.getUserObject(AbstractCellListHandler.ELEMENT_CELL_DELETE_SET) == null) {
+          if (elementNode != null) {
+            elementCell.putUserObject(AbstractCellListHandler.ELEMENT_CELL_DELETE_SET, OBJ);
+            elementCell.setAction(CellActionType.DELETE, new CellAction_DeleteNode(elementNode, CellAction_DeleteNode.DeleteDirection.FORWARD));
+          }
+        }
+        if (elementCell.getUserObject(ELEMENT_CELL_BACKSPACE_SET) == null) {
+          if (elementNode != null) {
+            elementCell.putUserObject(ELEMENT_CELL_BACKSPACE_SET, OBJ);
+            elementCell.setAction(CellActionType.BACKSPACE, new CellAction_DeleteNode(elementNode, CellAction_DeleteNode.DeleteDirection.BACKWARD));
+          }
+        }
+        if (elementCell.getUserObject(AbstractCellListHandler.ELEMENT_CELL_ACTIONS_SET) == null) {
+          if (elementNode != null) {
+            elementCell.putUserObject(AbstractCellListHandler.ELEMENT_CELL_ACTIONS_SET, OBJ);
+          }
+        }
+      }
+    }
+  }
+  private EditorCell createConstant_15() {
+    EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "");
+    editorCell.setCellId("Constant_fclqx9_s0");
+    editorCell.setDefaultText("");
+    return editorCell;
+  }
 
   private static final class PROPS {
     /*package*/ static final SProperty name$MnvL = MetaAdapterFactory.getProperty(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, 0x110396ec041L, "name");
@@ -485,11 +1064,19 @@ import org.jetbrains.mps.openapi.language.SConcept;
   private static final class CONCEPTS {
     /*package*/ static final SConcept PropertyAttribute$Gb = MetaAdapterFactory.getConcept(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x2eb1ad060897da56L, "jetbrains.mps.lang.core.structure.PropertyAttribute");
     /*package*/ static final SConcept LinkAttribute$v_ = MetaAdapterFactory.getConcept(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x2eb1ad060897da51L, "jetbrains.mps.lang.core.structure.LinkAttribute");
+    /*package*/ static final SConcept StateMachine$G2 = MetaAdapterFactory.getConcept(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68595L, "StateMachine.structure.StateMachine");
+    /*package*/ static final SConcept BaseState$sQ = MetaAdapterFactory.getConcept(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338ff44fe6L, "StateMachine.structure.BaseState");
+    /*package*/ static final SConcept Event$wQ = MetaAdapterFactory.getConcept(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fecaff5L, "StateMachine.structure.Event");
+    /*package*/ static final SConcept Transition$Hs = MetaAdapterFactory.getConcept(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fecaffaL, "StateMachine.structure.Transition");
   }
 
   private static final class LINKS {
     /*package*/ static final SReferenceLink entry$9OjP = MetaAdapterFactory.getReferenceLink(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68599L, 0x11faaf338fe685a3L, "entry");
     /*package*/ static final SReferenceLink do$9TWd = MetaAdapterFactory.getReferenceLink(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68599L, 0x11faaf338fe685a6L, "do");
     /*package*/ static final SReferenceLink exit$9UDg = MetaAdapterFactory.getReferenceLink(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68599L, 0x11faaf338fe685a9L, "exit");
+    /*package*/ static final SContainmentLink region$i_Ao = MetaAdapterFactory.getContainmentLink(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338ff18e88L, 0x11faaf338ff18e8aL, "region");
+    /*package*/ static final SContainmentLink states$9Vzo = MetaAdapterFactory.getContainmentLink(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68595L, 0x11faaf338fe685adL, "states");
+    /*package*/ static final SContainmentLink events$1xjU = MetaAdapterFactory.getContainmentLink(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68595L, 0x11faaf338fecb024L, "events");
+    /*package*/ static final SContainmentLink transitions$1BDl = MetaAdapterFactory.getContainmentLink(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68595L, 0x11faaf338fecb02aL, "transitions");
   }
 }
