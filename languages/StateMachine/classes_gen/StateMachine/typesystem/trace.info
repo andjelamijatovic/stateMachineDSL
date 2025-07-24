@@ -1,8 +1,92 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <debug-info version="2">
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1082485599095:jetbrains.mps.baseLanguage.structure.BlockStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123140:jetbrains.mps.baseLanguage.structure.ConstructorDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123155:jetbrains.mps.baseLanguage.structure.ExpressionStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1144226303539:jetbrains.mps.baseLanguage.structure.ForeachStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123159:jetbrains.mps.baseLanguage.structure.IfStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123165:jetbrains.mps.baseLanguage.structure.InstanceMethodDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242864:jetbrains.mps.baseLanguage.structure.LocalVariableDeclarationStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242878:jetbrains.mps.baseLanguage.structure.ReturnStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123157:jetbrains.mps.baseLanguage.structure.Statement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070462154015:jetbrains.mps.baseLanguage.structure.StaticFieldDeclaration" />
   <root>
     <file name="TypesystemDescriptor.java">
-      <unit at="7,0,11,0" name="StateMachine.typesystem.TypesystemDescriptor" />
+      <unit at="8,0,16,0" name="StateMachine.typesystem.TypesystemDescriptor" />
+    </file>
+  </root>
+  <root nodeRef="r:0f8218c0-532c-45e5-9898-6ea883d0badb(StateMachine.typesystem)/1295540478822544495">
+    <file name="TypesystemDescriptor.java">
+      <node id="1295540478822544495" at="10,5,11,118" concept="6" />
+      <node id="1295540478822544495" at="11,118,12,55" concept="2" />
+      <node id="1295540478822544495" at="9,33,13,5" concept="0" />
+      <scope id="1295540478822544495" at="10,5,12,55">
+        <var name="nonTypesystemRule" id="1295540478822544495" />
+      </scope>
+    </file>
+    <file name="check_Single_InitialState_in_StateMachine_NonTypesystemRule.java">
+      <node id="1295540478822854749" at="24,125,25,32" concept="6" />
+      <node id="1295540478822854852" at="25,32,26,0" concept="8" />
+      <node id="1295540478822863173" at="28,74,29,30" concept="2" />
+      <node id="1295540478822887234" at="31,5,32,0" concept="8" />
+      <node id="1295540478822909937" at="34,7,35,66" concept="6" />
+      <node id="1295540478822909937" at="35,66,36,234" concept="6" />
+      <node id="1295540478823044251" at="38,5,39,0" concept="8" />
+      <node id="1295540478823063379" at="41,7,42,66" concept="6" />
+      <node id="1295540478823063379" at="42,66,43,249" concept="6" />
+      <node id="1295540478822544495" at="47,50,48,36" concept="7" />
+      <node id="1295540478822544495" at="50,68,51,102" concept="7" />
+      <node id="1295540478822544495" at="53,30,54,17" concept="7" />
+      <node id="1295540478822544495" at="58,0,59,0" concept="9" trace="InitialState$Y0" />
+      <node id="1295540478822544495" at="59,0,60,0" concept="9" trace="StateMachine$G2" />
+      <node id="1295540478822544495" at="63,0,64,0" concept="9" trace="states$9Vzo" />
+      <node id="1295540478822544495" at="22,0,24,0" concept="1" trace="check_Single_InitialState_in_StateMachine_NonTypesystemRule#()V" />
+      <node id="1295540478822858607" at="27,109,30,7" concept="4" />
+      <node id="1295540478822544495" at="47,0,50,0" concept="5" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="1295540478822544495" at="50,0,53,0" concept="5" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
+      <node id="1295540478822544495" at="53,0,56,0" concept="5" trace="overrides#()Z" />
+      <node id="1295540478822909937" at="33,35,37,7" concept="0" />
+      <node id="1295540478823063379" at="40,34,44,7" concept="0" />
+      <node id="1295540478822856185" at="26,0,31,5" concept="3" />
+      <node id="1295540478822888042" at="32,0,38,5" concept="4" />
+      <node id="1295540478823044326" at="39,0,45,5" concept="4" />
+      <node id="1295540478822544495" at="24,0,47,0" concept="5" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
+      <scope id="1295540478822544495" at="22,72,22,72" />
+      <scope id="1295540478822858609" at="28,74,29,30" />
+      <scope id="1295540478822544495" at="47,50,48,36" />
+      <scope id="1295540478822544495" at="50,68,51,102" />
+      <scope id="1295540478822544495" at="53,30,54,17" />
+      <scope id="1295540478822544495" at="22,0,24,0" />
+      <scope id="1295540478822909937" at="34,7,36,234">
+        <var name="_reporter_2309309498" id="1295540478822909937" />
+        <var name="errorTarget" id="1295540478822909937" />
+      </scope>
+      <scope id="1295540478823063379" at="41,7,43,249">
+        <var name="_reporter_2309309498" id="1295540478823063379" />
+        <var name="errorTarget" id="1295540478823063379" />
+      </scope>
+      <scope id="1295540478822856191" at="27,109,30,7" />
+      <scope id="1295540478822544495" at="47,0,50,0" />
+      <scope id="1295540478822544495" at="50,0,53,0">
+        <var name="argument" id="1295540478822544495" />
+      </scope>
+      <scope id="1295540478822544495" at="53,0,56,0" />
+      <scope id="1295540478822888044" at="33,35,37,7" />
+      <scope id="1295540478823044328" at="40,34,44,7" />
+      <scope id="1295540478822856185" at="26,0,31,5">
+        <var name="state" id="1295540478822856187" />
+      </scope>
+      <scope id="1295540478822544496" at="24,125,45,5">
+        <var name="initialStateCounter" id="1295540478822854752" />
+      </scope>
+      <scope id="1295540478822544495" at="24,0,47,0">
+        <var name="stateMachine" id="1295540478822544495" />
+        <var name="status" id="1295540478822544495" />
+        <var name="typeCheckingContext" id="1295540478822544495" />
+      </scope>
+      <unit id="1295540478822544495" at="62,0,65,0" name="StateMachine.typesystem.check_Single_InitialState_in_StateMachine_NonTypesystemRule$LINKS" />
+      <unit id="1295540478822544495" at="57,0,61,0" name="StateMachine.typesystem.check_Single_InitialState_in_StateMachine_NonTypesystemRule$CONCEPTS" />
+      <unit id="1295540478822544495" at="21,0,66,0" name="StateMachine.typesystem.check_Single_InitialState_in_StateMachine_NonTypesystemRule" />
     </file>
   </root>
 </debug-info>

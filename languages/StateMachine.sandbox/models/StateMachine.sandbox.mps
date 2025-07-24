@@ -34,10 +34,10 @@
   </registry>
   <node concept="2u72EA" id="17UFNefZ0D_">
     <property role="TrG5h" value="Heater" />
-    <node concept="2u725f" id="17UFNeg0XVC" role="2u72Eu">
+    <node concept="2u725f" id="17UFNegpkXO" role="2u72Eu">
       <property role="TrG5h" value="start" />
     </node>
-    <node concept="2u73sK" id="17UFNeg0XVH" role="2u72Eu">
+    <node concept="2u73sK" id="17UFNegpkYT" role="2u72Eu">
       <property role="TrG5h" value="finish" />
     </node>
     <node concept="2u72EE" id="17UFNeg0XWE" role="2u72Eu">
@@ -52,8 +52,8 @@
         <node concept="2u73sK" id="17UFNeg1KXF" role="2u72Eu">
           <property role="TrG5h" value="f1" />
         </node>
-        <node concept="2u725f" id="17UFNeg9f8O" role="2u72Eu">
-          <property role="TrG5h" value="i1" />
+        <node concept="2u725f" id="17UFNegpkYl" role="2u72Eu">
+          <property role="TrG5h" value="st" />
         </node>
         <node concept="2u72EE" id="17UFNeg1KXZ" role="2u72Eu">
           <property role="TrG5h" value="s1" />
@@ -92,7 +92,7 @@
       <property role="TrG5h" value="event33" />
     </node>
     <node concept="2u5w39" id="17UFNeg0XWZ" role="2u5xWp">
-      <ref role="2u5xWz" node="17UFNeg0XVC" resolve="start" />
+      <ref role="2u5xWz" node="17UFNegpkXO" resolve="start" />
       <ref role="2u5xWF" node="17UFNeg0XWE" resolve="State1 " />
       <ref role="2u5xWC" node="17UFNeg0XWU" resolve="event1" />
     </node>
