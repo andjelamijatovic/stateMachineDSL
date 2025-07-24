@@ -15,11 +15,13 @@ import jetbrains.mps.smodel.adapter.ids.PrimitiveTypeId;
 public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
   /*package*/ final ConceptDescriptor myConceptAction = createDescriptorForAction();
   /*package*/ final ConceptDescriptor myConceptActivity = createDescriptorForActivity();
+  /*package*/ final ConceptDescriptor myConceptBaseState = createDescriptorForBaseState();
   /*package*/ final ConceptDescriptor myConceptEvent = createDescriptorForEvent();
   /*package*/ final ConceptDescriptor myConceptFinalState = createDescriptorForFinalState();
   /*package*/ final ConceptDescriptor myConceptInitialState = createDescriptorForInitialState();
   /*package*/ final ConceptDescriptor myConceptState = createDescriptorForState();
   /*package*/ final ConceptDescriptor myConceptStateMachine = createDescriptorForStateMachine();
+  /*package*/ final ConceptDescriptor myConceptSubstate = createDescriptorForSubstate();
   /*package*/ final ConceptDescriptor myConceptTransition = createDescriptorForTransition();
   private final LanguageConceptSwitch myIndexSwitch;
 
@@ -35,7 +37,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
 
   @Override
   public Collection<ConceptDescriptor> getDescriptors() {
-    return Arrays.asList(myConceptAction, myConceptActivity, myConceptEvent, myConceptFinalState, myConceptInitialState, myConceptState, myConceptStateMachine, myConceptTransition);
+    return Arrays.asList(myConceptAction, myConceptActivity, myConceptBaseState, myConceptEvent, myConceptFinalState, myConceptInitialState, myConceptState, myConceptStateMachine, myConceptSubstate, myConceptTransition);
   }
 
   @Override
@@ -46,6 +48,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
         return myConceptAction;
       case LanguageConceptSwitch.Activity:
         return myConceptActivity;
+      case LanguageConceptSwitch.BaseState:
+        return myConceptBaseState;
       case LanguageConceptSwitch.Event:
         return myConceptEvent;
       case LanguageConceptSwitch.FinalState:
@@ -56,6 +60,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
         return myConceptState;
       case LanguageConceptSwitch.StateMachine:
         return myConceptStateMachine;
+      case LanguageConceptSwitch.Substate:
+        return myConceptSubstate;
       case LanguageConceptSwitch.Transition:
         return myConceptTransition;
       default:
@@ -84,6 +90,14 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.version(3);
     return b.create();
   }
+  private static ConceptDescriptor createDescriptorForBaseState() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("StateMachine", "BaseState", 0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338ff44fe6L);
+    b.class_(false, true, false);
+    b.parent(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L);
+    b.origin("r:3044c57b-db3e-4c76-b068-c7bd962dd549(StateMachine.structure)/1295540478815784934");
+    b.version(3);
+    return b.create();
+  }
   private static ConceptDescriptor createDescriptorForEvent() {
     ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("StateMachine", "Event", 0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fecaff5L);
     b.class_(false, false, false);
@@ -95,8 +109,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
   private static ConceptDescriptor createDescriptorForFinalState() {
     ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("StateMachine", "FinalState", 0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe69803L);
     b.class_(false, false, false);
-    // extends: StateMachine.structure.State
-    b.super_(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68599L);
+    // extends: StateMachine.structure.BaseState
+    b.super_(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338ff44fe6L);
     b.parent(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L);
     b.origin("r:3044c57b-db3e-4c76-b068-c7bd962dd549(StateMachine.structure)/1295540478814885891");
     b.version(3);
@@ -105,8 +119,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
   private static ConceptDescriptor createDescriptorForInitialState() {
     ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("StateMachine", "InitialState", 0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68e7cL);
     b.class_(false, false, false);
-    // extends: StateMachine.structure.State
-    b.super_(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68599L);
+    // extends: StateMachine.structure.BaseState
+    b.super_(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338ff44fe6L);
     b.origin("r:3044c57b-db3e-4c76-b068-c7bd962dd549(StateMachine.structure)/1295540478814883452");
     b.version(3);
     return b.create();
@@ -114,7 +128,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
   private static ConceptDescriptor createDescriptorForState() {
     ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("StateMachine", "State", 0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68599L);
     b.class_(false, false, false);
-    b.parent(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L);
+    // extends: StateMachine.structure.BaseState
+    b.super_(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338ff44fe6L);
     b.origin("r:3044c57b-db3e-4c76-b068-c7bd962dd549(StateMachine.structure)/1295540478814881177");
     b.version(3);
     b.associate("entry", 0x11faaf338fe685a3L).target(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe6859dL).optional(true).origin("1295540478814881187").done();
@@ -128,11 +143,19 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.parent(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L);
     b.origin("r:3044c57b-db3e-4c76-b068-c7bd962dd549(StateMachine.structure)/1295540478814881173");
     b.version(3);
-    b.aggregate("states", 0x11faaf338fe685adL).target(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68599L).optional(false).ordered(true).multiple(true).origin("1295540478814881197").done();
-    b.aggregate("initialState", 0x11faaf338fe68e7eL).target(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68e7cL).optional(false).ordered(true).multiple(false).origin("1295540478814883454").done();
-    b.aggregate("finalState", 0x11faaf338fe69805L).target(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe69803L).optional(false).ordered(true).multiple(false).origin("1295540478814885893").done();
+    b.aggregate("states", 0x11faaf338fe685adL).target(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338ff44fe6L).optional(false).ordered(true).multiple(true).origin("1295540478814881197").done();
     b.aggregate("events", 0x11faaf338fecb024L).target(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fecaff5L).optional(true).ordered(true).multiple(true).origin("1295540478815285284").done();
     b.aggregate("transitions", 0x11faaf338fecb02aL).target(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fecaffaL).optional(true).ordered(true).multiple(true).origin("1295540478815285290").done();
+    return b.create();
+  }
+  private static ConceptDescriptor createDescriptorForSubstate() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("StateMachine", "Substate", 0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338ff18e88L);
+    b.class_(false, false, false);
+    // extends: StateMachine.structure.State
+    b.super_(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68599L);
+    b.origin("r:3044c57b-db3e-4c76-b068-c7bd962dd549(StateMachine.structure)/1295540478815604360");
+    b.version(3);
+    b.aggregate("region", 0x11faaf338ff18e8aL).target(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68595L).optional(true).ordered(true).multiple(false).origin("1295540478815604362").done();
     return b.create();
   }
   private static ConceptDescriptor createDescriptorForTransition() {
@@ -141,8 +164,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.origin("r:3044c57b-db3e-4c76-b068-c7bd962dd549(StateMachine.structure)/1295540478815285242");
     b.version(3);
     b.property("guard", 0x11faaf338fecaffbL).type(PrimitiveTypeId.STRING).origin("1295540478815285243").done();
-    b.associate("fromState", 0x11faaf338fecb010L).target(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68599L).optional(false).origin("1295540478815285264").done();
-    b.associate("toState", 0x11faaf338fecb018L).target(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68599L).optional(false).origin("1295540478815285272").done();
+    b.associate("fromState", 0x11faaf338fecb010L).target(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338ff44fe6L).optional(false).origin("1295540478815285264").done();
+    b.associate("toState", 0x11faaf338fecb018L).target(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338ff44fe6L).optional(false).origin("1295540478815285272").done();
     b.associate("event", 0x11faaf338fecb01bL).target(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fecaff5L).optional(false).origin("1295540478815285275").done();
     b.associate("action", 0x11faaf338fecb01fL).target(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe6859dL).optional(true).origin("1295540478815285279").done();
     return b.create();
