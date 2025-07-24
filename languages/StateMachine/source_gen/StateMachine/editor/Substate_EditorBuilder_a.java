@@ -9,12 +9,14 @@ import jetbrains.mps.openapi.editor.EditorContext;
 import jetbrains.mps.openapi.editor.cells.EditorCell;
 import jetbrains.mps.nodeEditor.cells.EditorCell_Collection;
 import jetbrains.mps.nodeEditor.cellLayout.CellLayout_Vertical;
-import jetbrains.mps.nodeEditor.cellLayout.CellLayout_Indent;
 import jetbrains.mps.openapi.editor.style.Style;
 import jetbrains.mps.editor.runtime.style.StyleImpl;
 import jetbrains.mps.editor.runtime.style.StyleAttributes;
+import jetbrains.mps.nodeEditor.cellLayout.CellLayout_Indent;
 import jetbrains.mps.nodeEditor.cells.EditorCell_Indent;
 import jetbrains.mps.nodeEditor.cells.EditorCell_Constant;
+import jetbrains.mps.nodeEditor.MPSFonts;
+import jetbrains.mps.nodeEditor.MPSColors;
 import org.jetbrains.mps.openapi.language.SProperty;
 import jetbrains.mps.openapi.editor.menus.transformation.SPropertyInfo;
 import jetbrains.mps.nodeEditor.cells.EditorCell_Property;
@@ -73,29 +75,37 @@ import org.jetbrains.mps.openapi.language.SConcept;
     editorCell.setBig(true);
     setCellContext(editorCell);
     editorCell.addEditorCell(createCollection_1());
+    editorCell.addEditorCell(createConstant_14());
+    return editorCell;
+  }
+  private EditorCell createCollection_1() {
+    EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Vertical());
+    editorCell.setCellId("Collection_fclqx9_a0");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.DRAW_BORDER, true);
+    editorCell.getStyle().putAll(style);
     editorCell.addEditorCell(createCollection_2());
     editorCell.addEditorCell(createCollection_3());
     editorCell.addEditorCell(createCollection_4());
     editorCell.addEditorCell(createCollection_5());
-    editorCell.addEditorCell(createConstant_5());
     editorCell.addEditorCell(createCollection_6());
-    editorCell.addEditorCell(createConstant_7());
+    editorCell.addEditorCell(createConstant_5());
     editorCell.addEditorCell(createCollection_7());
-    editorCell.addEditorCell(createConstant_9());
+    editorCell.addEditorCell(createConstant_7());
     editorCell.addEditorCell(createCollection_8());
-    editorCell.addEditorCell(createCollection_11());
-    editorCell.addEditorCell(createConstant_11());
+    editorCell.addEditorCell(createConstant_9());
+    editorCell.addEditorCell(createCollection_9());
     editorCell.addEditorCell(createCollection_12());
-    editorCell.addEditorCell(createConstant_12());
-    editorCell.addEditorCell(createCollection_15());
-    editorCell.addEditorCell(createConstant_14());
+    editorCell.addEditorCell(createCollection_13());
+    editorCell.addEditorCell(createConstant_11());
     editorCell.addEditorCell(createCollection_16());
-    editorCell.addEditorCell(createConstant_15());
+    editorCell.addEditorCell(createCollection_17());
+    editorCell.addEditorCell(createConstant_13());
     return editorCell;
   }
-  private EditorCell createCollection_1() {
+  private EditorCell createCollection_2() {
     EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Indent());
-    editorCell.setCellId("Collection_fclqx9_a0");
+    editorCell.setCellId("Collection_fclqx9_a0a");
     Style style = new StyleImpl();
     style.set(StyleAttributes.SELECTABLE, false);
     editorCell.getStyle().putAll(style);
@@ -120,7 +130,11 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createConstant_0() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "state:");
-    editorCell.setCellId("Constant_fclqx9_d0a");
+    editorCell.setCellId("Constant_fclqx9_d0a0");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.FONT_STYLE, MPSFonts.BOLD_ITALIC);
+    style.set(StyleAttributes.TEXT_COLOR, getStyleRegistry().getSimpleColor(MPSColors.DARK_MAGENTA));
+    editorCell.getStyle().putAll(style);
     editorCell.setDefaultText("");
     return editorCell;
   }
@@ -132,6 +146,10 @@ import org.jetbrains.mps.openapi.language.SConcept;
       EditorCell_Property editorCell = EditorCell_Property.create(getEditorContext(), new SPropertyAccessor(myNode, property, false, false), myNode);
       editorCell.setDefaultText("<no name>");
       editorCell.setCellId("property_name");
+      Style style = new StyleImpl();
+      style.set(StyleAttributes.FONT_STYLE, MPSFonts.BOLD_ITALIC);
+      style.set(StyleAttributes.TEXT_COLOR, getStyleRegistry().getSimpleColor(MPSColors.DARK_MAGENTA));
+      editorCell.getStyle().putAll(style);
       editorCell.setSubstituteInfo(new SPropertySubstituteInfo(editorCell, property));
       setCellContext(editorCell);
       Iterable<SNode> propertyAttributes = SNodeOperations.ofConcept(new IAttributeDescriptor.AllAttributes().list(myNode), CONCEPTS.PropertyAttribute$Gb);
@@ -145,9 +163,9 @@ import org.jetbrains.mps.openapi.language.SConcept;
       getCellFactory().popCellContext();
     }
   }
-  private EditorCell createCollection_2() {
+  private EditorCell createCollection_3() {
     EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Horizontal());
-    editorCell.setCellId("Collection_fclqx9_b0");
+    editorCell.setCellId("Collection_fclqx9_b0a");
     Style style = new StyleImpl();
     style.set(StyleAttributes.SELECTABLE, false);
     editorCell.getStyle().putAll(style);
@@ -161,13 +179,13 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createConstant_1() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "---------------------------");
-    editorCell.setCellId("Constant_fclqx9_b1a");
+    editorCell.setCellId("Constant_fclqx9_b1a0");
     editorCell.setDefaultText("");
     return editorCell;
   }
-  private EditorCell createCollection_3() {
+  private EditorCell createCollection_4() {
     EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Horizontal());
-    editorCell.setCellId("Collection_fclqx9_c0");
+    editorCell.setCellId("Collection_fclqx9_c0a");
     Style style = new StyleImpl();
     style.set(StyleAttributes.SELECTABLE, false);
     editorCell.getStyle().putAll(style);
@@ -182,7 +200,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createConstant_2() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "entry:");
-    editorCell.setCellId("Constant_fclqx9_b2a");
+    editorCell.setCellId("Constant_fclqx9_b2a0");
     editorCell.setDefaultText("");
     return editorCell;
   }
@@ -257,9 +275,9 @@ import org.jetbrains.mps.openapi.language.SConcept;
       }
     }
   }
-  private EditorCell createCollection_4() {
+  private EditorCell createCollection_5() {
     EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Horizontal());
-    editorCell.setCellId("Collection_fclqx9_d0");
+    editorCell.setCellId("Collection_fclqx9_d0a");
     Style style = new StyleImpl();
     style.set(StyleAttributes.SELECTABLE, false);
     editorCell.getStyle().putAll(style);
@@ -274,7 +292,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createConstant_3() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "do:");
-    editorCell.setCellId("Constant_fclqx9_b3a");
+    editorCell.setCellId("Constant_fclqx9_b3a0");
     editorCell.setDefaultText("");
     return editorCell;
   }
@@ -349,9 +367,9 @@ import org.jetbrains.mps.openapi.language.SConcept;
       }
     }
   }
-  private EditorCell createCollection_5() {
+  private EditorCell createCollection_6() {
     EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Horizontal());
-    editorCell.setCellId("Collection_fclqx9_e0");
+    editorCell.setCellId("Collection_fclqx9_e0a");
     Style style = new StyleImpl();
     style.set(StyleAttributes.SELECTABLE, false);
     editorCell.getStyle().putAll(style);
@@ -366,7 +384,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createConstant_4() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "exit:");
-    editorCell.setCellId("Constant_fclqx9_b4a");
+    editorCell.setCellId("Constant_fclqx9_b4a0");
     editorCell.setDefaultText("");
     return editorCell;
   }
@@ -443,13 +461,13 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createConstant_5() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "");
-    editorCell.setCellId("Constant_fclqx9_f0");
+    editorCell.setCellId("Constant_fclqx9_f0a");
     editorCell.setDefaultText("");
     return editorCell;
   }
-  private EditorCell createCollection_6() {
+  private EditorCell createCollection_7() {
     EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Horizontal());
-    editorCell.setCellId("Collection_fclqx9_g0");
+    editorCell.setCellId("Collection_fclqx9_g0a");
     Style style = new StyleImpl();
     style.set(StyleAttributes.SELECTABLE, false);
     editorCell.getStyle().putAll(style);
@@ -469,7 +487,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createConstant_6() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "Region of state");
-    editorCell.setCellId("Constant_fclqx9_c6a");
+    editorCell.setCellId("Constant_fclqx9_c6a0");
     editorCell.setDefaultText("");
     return editorCell;
   }
@@ -496,13 +514,13 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createConstant_7() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "");
-    editorCell.setCellId("Constant_fclqx9_h0");
+    editorCell.setCellId("Constant_fclqx9_h0a");
     editorCell.setDefaultText("");
     return editorCell;
   }
-  private EditorCell createCollection_7() {
+  private EditorCell createCollection_8() {
     EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Horizontal());
-    editorCell.setCellId("Collection_fclqx9_i0");
+    editorCell.setCellId("Collection_fclqx9_i0a");
     Style style = new StyleImpl();
     style.set(StyleAttributes.SELECTABLE, false);
     editorCell.getStyle().putAll(style);
@@ -521,33 +539,33 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createConstant_8() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "STATES:");
-    editorCell.setCellId("Constant_fclqx9_c8a");
+    editorCell.setCellId("Constant_fclqx9_c8a0");
     editorCell.setDefaultText("");
     return editorCell;
   }
   private EditorCell createConstant_9() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "");
-    editorCell.setCellId("Constant_fclqx9_j0");
+    editorCell.setCellId("Constant_fclqx9_j0a");
     editorCell.setDefaultText("");
     return editorCell;
   }
-  private EditorCell createCollection_8() {
+  private EditorCell createCollection_9() {
     EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Indent());
-    editorCell.setCellId("Collection_fclqx9_k0");
+    editorCell.setCellId("Collection_fclqx9_k0a");
     Style style = new StyleImpl();
     style.set(StyleAttributes.SELECTABLE, false);
     editorCell.getStyle().putAll(style);
     editorCell.addEditorCell(createIndentCell_11());
-    editorCell.addEditorCell(createCollection_9());
+    editorCell.addEditorCell(createCollection_10());
     return editorCell;
   }
   private EditorCell createIndentCell_11() {
     EditorCell_Indent editorCell = new EditorCell_Indent(getEditorContext(), myNode);
     return editorCell;
   }
-  private EditorCell createCollection_9() {
+  private EditorCell createCollection_10() {
     EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Vertical());
-    editorCell.setCellId("Collection_fclqx9_b01a");
+    editorCell.setCellId("Collection_fclqx9_b01a0");
     Style style = new StyleImpl();
     style.set(StyleAttributes.SELECTABLE, false);
     editorCell.getStyle().putAll(style);
@@ -592,7 +610,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
     }
 
     /*package*/ EditorCell createCell() {
-      return createCollection_10();
+      return createCollection_11();
     }
 
     @NotNull
@@ -601,24 +619,24 @@ import org.jetbrains.mps.openapi.language.SConcept;
       return myNode;
     }
 
-    private EditorCell createCollection_10() {
+    private EditorCell createCollection_11() {
       EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Indent());
-      editorCell.setCellId("Collection_fclqx9_a0a1k0");
+      editorCell.setCellId("Collection_fclqx9_a0a1k0a");
       editorCell.addEditorCell(createRefNodeList_0());
       return editorCell;
     }
     private EditorCell createRefNodeList_0() {
-      AbstractCellListHandler handler = new statesListHandler_fclqx9_a0a0b01a(myNode, getEditorContext());
+      AbstractCellListHandler handler = new statesListHandler_fclqx9_a0a0b01a0(myNode, getEditorContext());
       EditorCell_Collection editorCell = handler.createCells(new CellLayout_Vertical(), false);
       editorCell.setCellId("refNodeList_states");
       editorCell.setSRole(handler.getElementSRole());
       return editorCell;
     }
-    private static class statesListHandler_fclqx9_a0a0b01a extends RefNodeListHandler {
+    private static class statesListHandler_fclqx9_a0a0b01a0 extends RefNodeListHandler {
       @NotNull
       private SNode myNode;
 
-      public statesListHandler_fclqx9_a0a0b01a(SNode ownerNode, EditorContext context) {
+      public statesListHandler_fclqx9_a0a0b01a0(SNode ownerNode, EditorContext context) {
         super(context, false);
         myNode = ownerNode;
       }
@@ -641,7 +659,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
       }
       public EditorCell createEmptyCell() {
         getCellFactory().pushCellContext();
-        getCellFactory().setNodeLocation(new SNodeLocation.FromParentAndLink(statesListHandler_fclqx9_a0a0b01a.this.getNode(), LINKS.states$9Vzo));
+        getCellFactory().setNodeLocation(new SNodeLocation.FromParentAndLink(statesListHandler_fclqx9_a0a0b01a0.this.getNode(), LINKS.states$9Vzo));
         try {
           EditorCell emptyCell = null;
           emptyCell = super.createEmptyCell();
@@ -682,9 +700,9 @@ import org.jetbrains.mps.openapi.language.SConcept;
       }
     }
   }
-  private EditorCell createCollection_11() {
+  private EditorCell createCollection_12() {
     EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Horizontal());
-    editorCell.setCellId("Collection_fclqx9_l0");
+    editorCell.setCellId("Collection_fclqx9_l0a");
     Style style = new StyleImpl();
     style.set(StyleAttributes.SELECTABLE, false);
     editorCell.getStyle().putAll(style);
@@ -703,33 +721,27 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createConstant_10() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "EVENTS:");
-    editorCell.setCellId("Constant_fclqx9_c11a");
+    editorCell.setCellId("Constant_fclqx9_c11a0");
     editorCell.setDefaultText("");
     return editorCell;
   }
-  private EditorCell createConstant_11() {
-    EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "");
-    editorCell.setCellId("Constant_fclqx9_m0");
-    editorCell.setDefaultText("");
-    return editorCell;
-  }
-  private EditorCell createCollection_12() {
+  private EditorCell createCollection_13() {
     EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Indent());
-    editorCell.setCellId("Collection_fclqx9_n0");
+    editorCell.setCellId("Collection_fclqx9_m0a");
     Style style = new StyleImpl();
     style.set(StyleAttributes.SELECTABLE, false);
     editorCell.getStyle().putAll(style);
     editorCell.addEditorCell(createIndentCell_14());
-    editorCell.addEditorCell(createCollection_13());
+    editorCell.addEditorCell(createCollection_14());
     return editorCell;
   }
   private EditorCell createIndentCell_14() {
     EditorCell_Indent editorCell = new EditorCell_Indent(getEditorContext(), myNode);
     return editorCell;
   }
-  private EditorCell createCollection_13() {
+  private EditorCell createCollection_14() {
     EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Vertical());
-    editorCell.setCellId("Collection_fclqx9_b31a");
+    editorCell.setCellId("Collection_fclqx9_b21a0");
     Style style = new StyleImpl();
     style.set(StyleAttributes.SELECTABLE, false);
     editorCell.getStyle().putAll(style);
@@ -773,7 +785,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
     }
 
     /*package*/ EditorCell createCell() {
-      return createCollection_14();
+      return createCollection_15();
     }
 
     @NotNull
@@ -782,24 +794,24 @@ import org.jetbrains.mps.openapi.language.SConcept;
       return myNode;
     }
 
-    private EditorCell createCollection_14() {
+    private EditorCell createCollection_15() {
       EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Indent());
-      editorCell.setCellId("Collection_fclqx9_a0a1n0");
+      editorCell.setCellId("Collection_fclqx9_a0a1m0a");
       editorCell.addEditorCell(createRefNodeList_1());
       return editorCell;
     }
     private EditorCell createRefNodeList_1() {
-      AbstractCellListHandler handler = new eventsListHandler_fclqx9_a0a0b31a(myNode, getEditorContext());
+      AbstractCellListHandler handler = new eventsListHandler_fclqx9_a0a0b21a0(myNode, getEditorContext());
       EditorCell_Collection editorCell = handler.createCells(new CellLayout_Vertical(), false);
       editorCell.setCellId("refNodeList_events");
       editorCell.setSRole(handler.getElementSRole());
       return editorCell;
     }
-    private static class eventsListHandler_fclqx9_a0a0b31a extends RefNodeListHandler {
+    private static class eventsListHandler_fclqx9_a0a0b21a0 extends RefNodeListHandler {
       @NotNull
       private SNode myNode;
 
-      public eventsListHandler_fclqx9_a0a0b31a(SNode ownerNode, EditorContext context) {
+      public eventsListHandler_fclqx9_a0a0b21a0(SNode ownerNode, EditorContext context) {
         super(context, false);
         myNode = ownerNode;
       }
@@ -822,7 +834,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
       }
       public EditorCell createEmptyCell() {
         getCellFactory().pushCellContext();
-        getCellFactory().setNodeLocation(new SNodeLocation.FromParentAndLink(eventsListHandler_fclqx9_a0a0b31a.this.getNode(), LINKS.events$1xjU));
+        getCellFactory().setNodeLocation(new SNodeLocation.FromParentAndLink(eventsListHandler_fclqx9_a0a0b21a0.this.getNode(), LINKS.events$1xjU));
         try {
           EditorCell emptyCell = null;
           emptyCell = super.createEmptyCell();
@@ -863,21 +875,21 @@ import org.jetbrains.mps.openapi.language.SConcept;
       }
     }
   }
-  private EditorCell createConstant_12() {
+  private EditorCell createConstant_11() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "");
-    editorCell.setCellId("Constant_fclqx9_o0");
+    editorCell.setCellId("Constant_fclqx9_n0a");
     editorCell.setDefaultText("");
     return editorCell;
   }
-  private EditorCell createCollection_15() {
+  private EditorCell createCollection_16() {
     EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Horizontal());
-    editorCell.setCellId("Collection_fclqx9_p0");
+    editorCell.setCellId("Collection_fclqx9_o0a");
     Style style = new StyleImpl();
     style.set(StyleAttributes.SELECTABLE, false);
     editorCell.getStyle().putAll(style);
     editorCell.addEditorCell(createIndentCell_15());
     editorCell.addEditorCell(createIndentCell_16());
-    editorCell.addEditorCell(createConstant_13());
+    editorCell.addEditorCell(createConstant_12());
     return editorCell;
   }
   private EditorCell createIndentCell_15() {
@@ -888,35 +900,29 @@ import org.jetbrains.mps.openapi.language.SConcept;
     EditorCell_Indent editorCell = new EditorCell_Indent(getEditorContext(), myNode);
     return editorCell;
   }
-  private EditorCell createConstant_13() {
+  private EditorCell createConstant_12() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "TRANSITIONS:");
-    editorCell.setCellId("Constant_fclqx9_c51a");
+    editorCell.setCellId("Constant_fclqx9_c41a0");
     editorCell.setDefaultText("");
     return editorCell;
   }
-  private EditorCell createConstant_14() {
-    EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "");
-    editorCell.setCellId("Constant_fclqx9_q0");
-    editorCell.setDefaultText("");
-    return editorCell;
-  }
-  private EditorCell createCollection_16() {
+  private EditorCell createCollection_17() {
     EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Indent());
-    editorCell.setCellId("Collection_fclqx9_r0");
+    editorCell.setCellId("Collection_fclqx9_p0a");
     Style style = new StyleImpl();
     style.set(StyleAttributes.SELECTABLE, false);
     editorCell.getStyle().putAll(style);
     editorCell.addEditorCell(createIndentCell_17());
-    editorCell.addEditorCell(createCollection_17());
+    editorCell.addEditorCell(createCollection_18());
     return editorCell;
   }
   private EditorCell createIndentCell_17() {
     EditorCell_Indent editorCell = new EditorCell_Indent(getEditorContext(), myNode);
     return editorCell;
   }
-  private EditorCell createCollection_17() {
+  private EditorCell createCollection_18() {
     EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Vertical());
-    editorCell.setCellId("Collection_fclqx9_b71a");
+    editorCell.setCellId("Collection_fclqx9_b51a0");
     Style style = new StyleImpl();
     style.set(StyleAttributes.SELECTABLE, false);
     editorCell.getStyle().putAll(style);
@@ -960,7 +966,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
     }
 
     /*package*/ EditorCell createCell() {
-      return createCollection_18();
+      return createCollection_19();
     }
 
     @NotNull
@@ -969,24 +975,24 @@ import org.jetbrains.mps.openapi.language.SConcept;
       return myNode;
     }
 
-    private EditorCell createCollection_18() {
+    private EditorCell createCollection_19() {
       EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Indent());
-      editorCell.setCellId("Collection_fclqx9_a0a1r0");
+      editorCell.setCellId("Collection_fclqx9_a0a1p0a");
       editorCell.addEditorCell(createRefNodeList_2());
       return editorCell;
     }
     private EditorCell createRefNodeList_2() {
-      AbstractCellListHandler handler = new transitionsListHandler_fclqx9_a0a0b71a(myNode, getEditorContext());
+      AbstractCellListHandler handler = new transitionsListHandler_fclqx9_a0a0b51a0(myNode, getEditorContext());
       EditorCell_Collection editorCell = handler.createCells(new CellLayout_Vertical(), false);
       editorCell.setCellId("refNodeList_transitions");
       editorCell.setSRole(handler.getElementSRole());
       return editorCell;
     }
-    private static class transitionsListHandler_fclqx9_a0a0b71a extends RefNodeListHandler {
+    private static class transitionsListHandler_fclqx9_a0a0b51a0 extends RefNodeListHandler {
       @NotNull
       private SNode myNode;
 
-      public transitionsListHandler_fclqx9_a0a0b71a(SNode ownerNode, EditorContext context) {
+      public transitionsListHandler_fclqx9_a0a0b51a0(SNode ownerNode, EditorContext context) {
         super(context, false);
         myNode = ownerNode;
       }
@@ -1009,7 +1015,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
       }
       public EditorCell createEmptyCell() {
         getCellFactory().pushCellContext();
-        getCellFactory().setNodeLocation(new SNodeLocation.FromParentAndLink(transitionsListHandler_fclqx9_a0a0b71a.this.getNode(), LINKS.transitions$1BDl));
+        getCellFactory().setNodeLocation(new SNodeLocation.FromParentAndLink(transitionsListHandler_fclqx9_a0a0b51a0.this.getNode(), LINKS.transitions$1BDl));
         try {
           EditorCell emptyCell = null;
           emptyCell = super.createEmptyCell();
@@ -1050,9 +1056,15 @@ import org.jetbrains.mps.openapi.language.SConcept;
       }
     }
   }
-  private EditorCell createConstant_15() {
+  private EditorCell createConstant_13() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "");
-    editorCell.setCellId("Constant_fclqx9_s0");
+    editorCell.setCellId("Constant_fclqx9_q0a");
+    editorCell.setDefaultText("");
+    return editorCell;
+  }
+  private EditorCell createConstant_14() {
+    EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "");
+    editorCell.setCellId("Constant_fclqx9_b0");
     editorCell.setDefaultText("");
     return editorCell;
   }
