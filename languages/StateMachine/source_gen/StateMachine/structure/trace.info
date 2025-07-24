@@ -46,8 +46,8 @@
       <node id="1295540478814881173" at="114,99,115,17" concept="0" />
       <node id="1295540478814881197" at="115,17,116,199" concept="0" />
       <node id="1295540478814883454" at="116,199,117,206" concept="0" />
-      <node id="1295540478814885893" at="117,206,118,203" concept="0" />
-      <node id="1295540478814881173" at="118,203,119,22" concept="4" />
+      <node id="1295540478814885893" at="117,206,118,204" concept="0" />
+      <node id="1295540478814881173" at="118,204,119,22" concept="4" />
       <node id="1295540478814881173" at="110,0,121,0" concept="7" trace="createDescriptorForStateMachine#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="1295540478814881173" at="52,46,53,37" />
       <scope id="1295540478814881173" at="110,70,119,22">

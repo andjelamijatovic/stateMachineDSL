@@ -1,3 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<product version="3" modelHash="-a2batdbzhns64l5wc4zrda8b97n2i0j" />
+<product version="3" modelHash="2e03vi4xvbvnxd39qqan6l1f22rg7vq">
+  <files names="Action_Editor.java:Action_EditorBuilder_a.java:Activity_Editor.java:Activity_EditorBuilder_a.java:EditorAspectDescriptorImpl.java:FinalState_Editor.java:FinalState_EditorBuilder_a.java:InitialState_Editor.java:InitialState_EditorBuilder_a.java:StateMachine_Editor.java:StateMachine_EditorBuilder_a.java:State_Editor.java:State_EditorBuilder_a.java" />
+</product>
 

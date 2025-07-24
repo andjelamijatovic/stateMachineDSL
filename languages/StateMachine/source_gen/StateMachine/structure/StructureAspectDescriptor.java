@@ -115,7 +115,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.version(3);
     b.aggregate("states", 0x11faaf338fe685adL).target(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68599L).optional(false).ordered(true).multiple(true).origin("1295540478814881197").done();
     b.aggregate("initialState", 0x11faaf338fe68e7eL).target(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68e7cL).optional(false).ordered(true).multiple(false).origin("1295540478814883454").done();
-    b.aggregate("finalState", 0x11faaf338fe69805L).target(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe69803L).optional(false).ordered(true).multiple(true).origin("1295540478814885893").done();
+    b.aggregate("finalState", 0x11faaf338fe69805L).target(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe69803L).optional(false).ordered(true).multiple(false).origin("1295540478814885893").done();
     return b.create();
   }
 }

@@ -24,14 +24,23 @@
   </registry>
   <node concept="2u72EA" id="17UFNefTCTQ">
     <property role="TrG5h" value="Dijagram promene stanja" />
-    <node concept="2u72EE" id="17UFNefTCTR" role="2u72Eu">
-      <property role="TrG5h" value="pranje" />
+    <node concept="2u72EE" id="17UFNefV0_S" role="2u72Eu">
+      <property role="TrG5h" value="Idle" />
+    </node>
+    <node concept="2u72EE" id="17UFNefV0_U" role="2u72Eu">
+      <property role="TrG5h" value="Heating" />
+    </node>
+    <node concept="2u72EE" id="17UFNefV0_X" role="2u72Eu">
+      <property role="TrG5h" value="Cooling" />
+    </node>
+    <node concept="2u72EE" id="17UFNefV0A1" role="2u72Eu">
+      <property role="TrG5h" value="Failure" />
     </node>
     <node concept="2u725f" id="17UFNefTDvX" role="2u725d">
-      <property role="TrG5h" value="pocetno" />
+      <property role="TrG5h" value="start" />
     </node>
-    <node concept="2u73sK" id="17UFNefTE72" role="2u73sQ">
-      <property role="TrG5h" value="krajnje" />
+    <node concept="2u73sK" id="17UFNefTOMH" role="2u73sQ">
+      <property role="TrG5h" value="finish" />
     </node>
   </node>
 </model>
