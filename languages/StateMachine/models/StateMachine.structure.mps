@@ -12,6 +12,7 @@
       <concept id="1169125787135" name="jetbrains.mps.lang.structure.structure.AbstractConceptDeclaration" flags="ig" index="PkWjJ">
         <property id="6714410169261853888" name="conceptId" index="EcuMT" />
         <child id="1071489727083" name="linkDeclaration" index="1TKVEi" />
+        <child id="1071489727084" name="propertyDeclaration" index="1TKVEl" />
       </concept>
       <concept id="1169127622168" name="jetbrains.mps.lang.structure.structure.InterfaceConceptReference" flags="ig" index="PrWs8">
         <reference id="1169127628841" name="intfc" index="PrY4T" />
@@ -20,6 +21,10 @@
         <property id="1096454100552" name="rootable" index="19KtqR" />
         <reference id="1071489389519" name="extends" index="1TJDcQ" />
         <child id="1169129564478" name="implements" index="PzmwI" />
+      </concept>
+      <concept id="1071489288299" name="jetbrains.mps.lang.structure.structure.PropertyDeclaration" flags="ig" index="1TJgyi">
+        <property id="241647608299431129" name="propertyId" index="IQ2nx" />
+        <reference id="1082985295845" name="dataType" index="AX2Wp" />
       </concept>
       <concept id="1071489288298" name="jetbrains.mps.lang.structure.structure.LinkDeclaration" flags="ig" index="1TJgyj">
         <property id="1071599776563" name="role" index="20kJfa" />
@@ -63,6 +68,20 @@
       <property role="20kJfa" value="finalState" />
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="17UFNefTDw3" resolve="FinalState" />
+    </node>
+    <node concept="1TJgyj" id="17UFNefVb0$" role="1TKVEi">
+      <property role="IQ2ns" value="1295540478815285284" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="events" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="17UFNefVaZP" resolve="Event" />
+    </node>
+    <node concept="1TJgyj" id="17UFNefVb0E" role="1TKVEi">
+      <property role="IQ2ns" value="1295540478815285290" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="transitions" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="17UFNefVaZU" resolve="Transition" />
     </node>
   </node>
   <node concept="1TIwiD" id="17UFNefTCmp">
@@ -115,6 +134,47 @@
     <ref role="1TJDcQ" node="17UFNefTCmp" resolve="State" />
     <node concept="PrWs8" id="17UFNefTDw4" role="PzmwI">
       <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="17UFNefVaZP">
+    <property role="EcuMT" value="1295540478815285237" />
+    <property role="TrG5h" value="Event" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" />
+    <node concept="PrWs8" id="17UFNefVaZR" role="PzmwI">
+      <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="17UFNefVaZU">
+    <property role="EcuMT" value="1295540478815285242" />
+    <property role="TrG5h" value="Transition" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" />
+    <node concept="1TJgyj" id="17UFNefVb0g" role="1TKVEi">
+      <property role="IQ2ns" value="1295540478815285264" />
+      <property role="20kJfa" value="fromState" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="17UFNefTCmp" resolve="State" />
+    </node>
+    <node concept="1TJgyj" id="17UFNefVb0o" role="1TKVEi">
+      <property role="IQ2ns" value="1295540478815285272" />
+      <property role="20kJfa" value="toState" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="17UFNefTCmp" resolve="State" />
+    </node>
+    <node concept="1TJgyj" id="17UFNefVb0r" role="1TKVEi">
+      <property role="IQ2ns" value="1295540478815285275" />
+      <property role="20kJfa" value="event" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="17UFNefVaZP" resolve="Event" />
+    </node>
+    <node concept="1TJgyj" id="17UFNefVb0v" role="1TKVEi">
+      <property role="IQ2ns" value="1295540478815285279" />
+      <property role="20kJfa" value="action" />
+      <ref role="20lvS9" node="17UFNefTCmt" resolve="Action" />
+    </node>
+    <node concept="1TJgyi" id="17UFNefVaZV" role="1TKVEl">
+      <property role="IQ2nx" value="1295540478815285243" />
+      <property role="TrG5h" value="guard" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
     </node>
   </node>
 </model>

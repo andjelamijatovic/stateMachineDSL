@@ -11,10 +11,12 @@ import jetbrains.mps.smodel.runtime.ConceptPresentationBuilder;
 public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase {
   private ConceptPresentation props_Action;
   private ConceptPresentation props_Activity;
+  private ConceptPresentation props_Event;
   private ConceptPresentation props_FinalState;
   private ConceptPresentation props_InitialState;
   private ConceptPresentation props_State;
   private ConceptPresentation props_StateMachine;
+  private ConceptPresentation props_Transition;
 
   @Override
   @Nullable
@@ -35,6 +37,13 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_Activity = cpb.create();
         }
         return props_Activity;
+      case LanguageConceptSwitch.Event:
+        if (props_Event == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.presentationByName();
+          props_Event = cpb.create();
+        }
+        return props_Event;
       case LanguageConceptSwitch.FinalState:
         if (props_FinalState == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
@@ -63,6 +72,13 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_StateMachine = cpb.create();
         }
         return props_StateMachine;
+      case LanguageConceptSwitch.Transition:
+        if (props_Transition == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.rawPresentation("Transition");
+          props_Transition = cpb.create();
+        }
+        return props_Transition;
     }
     return null;
   }

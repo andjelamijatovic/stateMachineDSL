@@ -11,19 +11,23 @@ public final class LanguageConceptSwitch {
   private final LanguageConceptIndex myIndex;
   public static final int Action = 0;
   public static final int Activity = 1;
-  public static final int FinalState = 2;
-  public static final int InitialState = 3;
-  public static final int State = 4;
-  public static final int StateMachine = 5;
+  public static final int Event = 2;
+  public static final int FinalState = 3;
+  public static final int InitialState = 4;
+  public static final int State = 5;
+  public static final int StateMachine = 6;
+  public static final int Transition = 7;
 
   public LanguageConceptSwitch() {
     LanguageConceptIndexBuilder builder = new LanguageConceptIndexBuilder(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL);
     builder.put(0x11faaf338fe6859dL, Action);
     builder.put(0x11faaf338fe685a0L, Activity);
+    builder.put(0x11faaf338fecaff5L, Event);
     builder.put(0x11faaf338fe69803L, FinalState);
     builder.put(0x11faaf338fe68e7cL, InitialState);
     builder.put(0x11faaf338fe68599L, State);
     builder.put(0x11faaf338fe68595L, StateMachine);
+    builder.put(0x11faaf338fecaffaL, Transition);
     myIndex = builder.seal();
   }
 
