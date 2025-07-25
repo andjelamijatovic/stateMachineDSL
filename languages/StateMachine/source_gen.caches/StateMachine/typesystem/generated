@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<product version="3" modelHash="-elu2falyrrlvaocngbgszbmlvap89h8">
-  <files names="TypesystemDescriptor.java:check_Single_InitialState_in_StateMachine_NonTypesystemRule.java:check_unigue_name_of_Event_NonTypesystemRule.java:check_unique_State_name_of_BaseState_NonTypesystemRule.java" />
+<product version="3" modelHash="-5o44h9f9jdxwtv8bu74gmrb06mkokmw">
+  <files names="TypesystemDescriptor.java:check_Single_InitialState_in_StateMachine_NonTypesystemRule.java:check_in_and_out_transition_of_BaseState_NonTypesystemRule.java:check_unigue_name_of_Event_NonTypesystemRule.java:check_unique_State_name_of_BaseState_NonTypesystemRule.java" />
 </product>
 

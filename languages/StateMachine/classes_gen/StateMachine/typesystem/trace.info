@@ -12,7 +12,7 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070462154015:jetbrains.mps.baseLanguage.structure.StaticFieldDeclaration" />
   <root>
     <file name="TypesystemDescriptor.java">
-      <unit at="8,0,24,0" name="StateMachine.typesystem.TypesystemDescriptor" />
+      <unit at="8,0,28,0" name="StateMachine.typesystem.TypesystemDescriptor" />
     </file>
   </root>
   <root nodeRef="r:0f8218c0-532c-45e5-9898-6ea883d0badb(StateMachine.typesystem)/1295540478822544495">
@@ -91,10 +91,10 @@
   </root>
   <root nodeRef="r:0f8218c0-532c-45e5-9898-6ea883d0badb(StateMachine.typesystem)/1295540478823437625">
     <file name="TypesystemDescriptor.java">
-      <node id="1295540478823437625" at="18,5,19,113" concept="6" />
-      <node id="1295540478823437625" at="19,113,20,55" concept="2" />
-      <node id="1295540478823437625" at="17,5,21,5" concept="0" />
-      <scope id="1295540478823437625" at="18,5,20,55">
+      <node id="1295540478823437625" at="22,5,23,113" concept="6" />
+      <node id="1295540478823437625" at="23,113,24,55" concept="2" />
+      <node id="1295540478823437625" at="21,5,25,5" concept="0" />
+      <scope id="1295540478823437625" at="22,5,24,55">
         <var name="nonTypesystemRule" id="1295540478823437625" />
       </scope>
     </file>
@@ -151,10 +151,10 @@
   </root>
   <root nodeRef="r:0f8218c0-532c-45e5-9898-6ea883d0badb(StateMachine.typesystem)/1295540478823598305">
     <file name="TypesystemDescriptor.java">
-      <node id="1295540478823598305" at="14,5,15,103" concept="6" />
-      <node id="1295540478823598305" at="15,103,16,55" concept="2" />
-      <node id="1295540478823598305" at="13,5,17,5" concept="0" />
-      <scope id="1295540478823598305" at="14,5,16,55">
+      <node id="1295540478823598305" at="18,5,19,103" concept="6" />
+      <node id="1295540478823598305" at="19,103,20,55" concept="2" />
+      <node id="1295540478823598305" at="17,5,21,5" concept="0" />
+      <scope id="1295540478823598305" at="18,5,20,55">
         <var name="nonTypesystemRule" id="1295540478823598305" />
       </scope>
     </file>
@@ -207,6 +207,77 @@
       <unit id="1295540478823598305" at="51,0,54,0" name="StateMachine.typesystem.check_unigue_name_of_Event_NonTypesystemRule$LINKS" />
       <unit id="1295540478823598305" at="55,0,58,0" name="StateMachine.typesystem.check_unigue_name_of_Event_NonTypesystemRule$CONCEPTS" />
       <unit id="1295540478823598305" at="23,0,59,0" name="StateMachine.typesystem.check_unigue_name_of_Event_NonTypesystemRule" />
+    </file>
+  </root>
+  <root nodeRef="r:0f8218c0-532c-45e5-9898-6ea883d0badb(StateMachine.typesystem)/1295540478826091470">
+    <file name="TypesystemDescriptor.java">
+      <node id="1295540478826091470" at="14,5,15,117" concept="6" />
+      <node id="1295540478826091470" at="15,117,16,55" concept="2" />
+      <node id="1295540478826091470" at="13,5,17,5" concept="0" />
+      <scope id="1295540478826091470" at="14,5,16,55">
+        <var name="nonTypesystemRule" id="1295540478826091470" />
+      </scope>
+    </file>
+    <file name="check_in_and_out_transition_of_BaseState_NonTypesystemRule.java">
+      <node id="1295540478826103396" at="27,143,28,13" concept="7" />
+      <node id="1295540478826103398" at="29,5,30,0" concept="8" />
+      <node id="1295540478826103445" at="30,0,31,71" concept="6" />
+      <node id="1295540478826108509" at="32,29,33,13" concept="7" />
+      <node id="1295540478826108512" at="34,5,35,0" concept="8" />
+      <node id="1295540478826108595" at="35,0,36,199" concept="6" />
+      <node id="1295540478826153494" at="36,199,37,201" concept="6" />
+      <node id="1295540478826164614" at="37,201,38,0" concept="8" />
+      <node id="1295540478826191408" at="40,7,41,66" concept="6" />
+      <node id="1295540478826191408" at="41,66,42,275" concept="6" />
+      <node id="1295540478826153169" at="44,5,45,0" concept="8" />
+      <node id="1295540478826091470" at="47,50,48,33" concept="7" />
+      <node id="1295540478826091470" at="50,68,51,102" concept="7" />
+      <node id="1295540478826091470" at="53,30,54,17" concept="7" />
+      <node id="1295540478826091470" at="58,0,59,0" concept="9" trace="Substate$ua" />
+      <node id="1295540478826091470" at="59,0,60,0" concept="9" trace="State$HY" />
+      <node id="1295540478826091470" at="60,0,61,0" concept="9" trace="BaseState$sQ" />
+      <node id="1295540478826091470" at="64,0,65,0" concept="9" trace="transitions$1BDl" />
+      <node id="1295540478826091470" at="65,0,66,0" concept="9" trace="toState$Iy_N" />
+      <node id="1295540478826091470" at="66,0,67,0" concept="9" trace="fromState$IrMm" />
+      <node id="1295540478826091470" at="24,0,26,0" concept="1" trace="check_in_and_out_transition_of_BaseState_NonTypesystemRule#()V" />
+      <node id="1295540478826092767" at="26,125,29,5" concept="4" />
+      <node id="1295540478826107408" at="31,71,34,5" concept="4" />
+      <node id="1295540478826091470" at="47,0,50,0" concept="5" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="1295540478826091470" at="50,0,53,0" concept="5" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
+      <node id="1295540478826091470" at="53,0,56,0" concept="5" trace="overrides#()Z" />
+      <node id="1295540478826191408" at="39,97,43,7" concept="0" />
+      <node id="1295540478826166937" at="38,0,44,5" concept="4" />
+      <node id="1295540478826091470" at="26,0,47,0" concept="5" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
+      <scope id="1295540478826091470" at="24,71,24,71" />
+      <scope id="1295540478826092769" at="27,143,28,13" />
+      <scope id="1295540478826107410" at="32,29,33,13" />
+      <scope id="1295540478826091470" at="47,50,48,33" />
+      <scope id="1295540478826091470" at="50,68,51,102" />
+      <scope id="1295540478826091470" at="53,30,54,17" />
+      <scope id="1295540478826091470" at="24,0,26,0" />
+      <scope id="1295540478826191408" at="40,7,42,275">
+        <var name="_reporter_2309309498" id="1295540478826191408" />
+        <var name="errorTarget" id="1295540478826191408" />
+      </scope>
+      <scope id="1295540478826091470" at="47,0,50,0" />
+      <scope id="1295540478826091470" at="50,0,53,0">
+        <var name="argument" id="1295540478826091470" />
+      </scope>
+      <scope id="1295540478826091470" at="53,0,56,0" />
+      <scope id="1295540478826166939" at="39,97,43,7" />
+      <scope id="1295540478826091471" at="26,125,45,0">
+        <var name="incoming" id="1295540478826108598" />
+        <var name="outgoing" id="1295540478826153495" />
+        <var name="parentNode" id="1295540478826103448" />
+      </scope>
+      <scope id="1295540478826091470" at="26,0,47,0">
+        <var name="currentState" id="1295540478826091470" />
+        <var name="status" id="1295540478826091470" />
+        <var name="typeCheckingContext" id="1295540478826091470" />
+      </scope>
+      <unit id="1295540478826091470" at="57,0,62,0" name="StateMachine.typesystem.check_in_and_out_transition_of_BaseState_NonTypesystemRule$CONCEPTS" />
+      <unit id="1295540478826091470" at="63,0,68,0" name="StateMachine.typesystem.check_in_and_out_transition_of_BaseState_NonTypesystemRule$LINKS" />
+      <unit id="1295540478826091470" at="23,0,69,0" name="StateMachine.typesystem.check_in_and_out_transition_of_BaseState_NonTypesystemRule" />
     </file>
   </root>
 </debug-info>
