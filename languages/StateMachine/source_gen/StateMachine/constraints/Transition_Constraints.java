@@ -73,9 +73,30 @@ public class Transition_Constraints extends BaseConstraintsDescriptor {
         };
       }
     };
+    BaseReferenceConstraintsDescriptor d2 = new BaseReferenceConstraintsDescriptor(LINKS.event$IziQ, this, true, false) {
+      @Nullable
+      @Override
+      public ReferenceScopeProvider getScopeProvider() {
+        return new BaseScopeProvider() {
+          @Override
+          public SNodeReference getSearchScopeValidatorNode() {
+            return new SNodePointer("r:3940ed17-869c-47f2-b8aa-160ec5165db3(StateMachine.constraints)", "1295540478827359121");
+          }
+          @Override
+          public Scope createScope(final ReferenceConstraintsContext _context) {
+            SNode parentNode = SNodeOperations.getNodeAncestor(_context.getReferenceNode(), CONCEPTS.StateMachine$G2, false, false);
+
+            List<SNode> events = SLinkOperations.getChildren(parentNode, LINKS.events$1xjU);
+
+            return ListScope.forNamedElements(events);
+          }
+        };
+      }
+    };
     Map<SReferenceLink, ReferenceConstraintsDescriptor> references = new HashMap<SReferenceLink, ReferenceConstraintsDescriptor>();
     references.put(d0.getReference(), d0);
     references.put(d1.getReference(), d1);
+    references.put(d2.getReference(), d2);
     return references;
   }
 
@@ -90,5 +111,7 @@ public class Transition_Constraints extends BaseConstraintsDescriptor {
     /*package*/ static final SReferenceLink toState$Iy_N = MetaAdapterFactory.getReferenceLink(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fecaffaL, 0x11faaf338fecb018L, "toState");
     /*package*/ static final SContainmentLink states$9Vzo = MetaAdapterFactory.getContainmentLink(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68595L, 0x11faaf338fe685adL, "states");
     /*package*/ static final SReferenceLink fromState$IrMm = MetaAdapterFactory.getReferenceLink(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fecaffaL, 0x11faaf338fecb010L, "fromState");
+    /*package*/ static final SReferenceLink event$IziQ = MetaAdapterFactory.getReferenceLink(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fecaffaL, 0x11faaf338fecb01bL, "event");
+    /*package*/ static final SContainmentLink events$1xjU = MetaAdapterFactory.getContainmentLink(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68595L, 0x11faaf338fecb024L, "events");
   }
 }

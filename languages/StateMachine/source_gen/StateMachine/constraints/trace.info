@@ -29,38 +29,58 @@
       <node id="1295540478825814065" at="68,0,69,92" concept="3" />
       <node id="1295540478825814072" at="69,92,70,0" concept="5" />
       <node id="1295540478825814073" at="70,0,71,152" concept="4" />
-      <node id="1295540478823930929" at="75,6,76,131" concept="3" />
-      <node id="1295540478823930930" at="76,131,77,42" concept="1" />
-      <node id="1295540478825812466" at="77,42,78,42" concept="1" />
-      <node id="1295540478823930929" at="78,42,79,22" concept="4" />
-      <node id="1295540478823930929" at="83,0,84,0" concept="6" trace="Transition$Hs" />
-      <node id="1295540478823930929" at="84,0,85,0" concept="6" trace="StateMachine$G2" />
-      <node id="1295540478823930929" at="85,0,86,0" concept="6" trace="InitialState$Y0" />
-      <node id="1295540478823930929" at="86,0,87,0" concept="6" trace="FinalState$Vz" />
-      <node id="1295540478823930929" at="90,0,91,0" concept="6" trace="toState$Iy_N" />
-      <node id="1295540478823930929" at="91,0,92,0" concept="6" trace="states$9Vzo" />
-      <node id="1295540478823930929" at="92,0,93,0" concept="6" trace="fromState$IrMm" />
+      <node id="1295540478827355625" at="82,63,83,127" concept="4" />
+      <node id="1295540478827368104" at="86,80,87,132" concept="3" />
+      <node id="1295540478827368112" at="87,132,88,0" concept="5" />
+      <node id="1295540478827368113" at="88,0,89,92" concept="3" />
+      <node id="1295540478827368120" at="89,92,90,0" concept="5" />
+      <node id="1295540478827368121" at="90,0,91,54" concept="4" />
+      <node id="1295540478823930929" at="95,6,96,131" concept="3" />
+      <node id="1295540478823930930" at="96,131,97,42" concept="1" />
+      <node id="1295540478825812466" at="97,42,98,42" concept="1" />
+      <node id="1295540478827355625" at="98,42,99,42" concept="1" />
+      <node id="1295540478823930929" at="99,42,100,22" concept="4" />
+      <node id="1295540478823930929" at="104,0,105,0" concept="6" trace="Transition$Hs" />
+      <node id="1295540478823930929" at="105,0,106,0" concept="6" trace="StateMachine$G2" />
+      <node id="1295540478823930929" at="106,0,107,0" concept="6" trace="InitialState$Y0" />
+      <node id="1295540478823930929" at="107,0,108,0" concept="6" trace="FinalState$Vz" />
+      <node id="1295540478823930929" at="111,0,112,0" concept="6" trace="toState$Iy_N" />
+      <node id="1295540478823930929" at="112,0,113,0" concept="6" trace="states$9Vzo" />
+      <node id="1295540478823930929" at="113,0,114,0" concept="6" trace="fromState$IrMm" />
+      <node id="1295540478823930929" at="114,0,115,0" concept="6" trace="event$IziQ" />
+      <node id="1295540478823930929" at="115,0,116,0" concept="6" trace="events$1xjU" />
       <node id="1295540478823930929" at="29,0,32,0" concept="0" trace="Transition_Constraints#()V" />
       <node id="1295540478823930930" at="40,0,44,0" concept="2" trace="getSearchScopeValidatorNode#()Lorg/jetbrains/mps/openapi/model/SNodeReference;" />
       <node id="1295540478825812466" at="61,0,65,0" concept="2" trace="getSearchScopeValidatorNode#()Lorg/jetbrains/mps/openapi/model/SNodeReference;" />
+      <node id="1295540478827355625" at="81,0,85,0" concept="2" trace="getSearchScopeValidatorNode#()Lorg/jetbrains/mps/openapi/model/SNodeReference;" />
       <node id="1295540478825812466" at="65,0,73,0" concept="2" trace="createScope#(Ljetbrains/mps/smodel/runtime/ReferenceConstraintsContext;)Ljetbrains/mps/scope/Scope;" />
+      <node id="1295540478827355625" at="85,0,93,0" concept="2" trace="createScope#(Ljetbrains/mps/smodel/runtime/ReferenceConstraintsContext;)Ljetbrains/mps/scope/Scope;" />
       <node id="1295540478823930930" at="44,0,53,0" concept="2" trace="createScope#(Ljetbrains/mps/smodel/runtime/ReferenceConstraintsContext;)Ljetbrains/mps/scope/Scope;" />
       <node id="1295540478825812466" at="59,56,73,10" concept="4" />
+      <node id="1295540478827355625" at="79,56,93,10" concept="4" />
       <node id="1295540478823930930" at="38,56,53,10" concept="4" />
       <node id="1295540478825812466" at="57,0,75,0" concept="2" trace="getScopeProvider#()Ljetbrains/mps/smodel/runtime/ReferenceScopeProvider;" />
+      <node id="1295540478827355625" at="77,0,95,0" concept="2" trace="getScopeProvider#()Ljetbrains/mps/smodel/runtime/ReferenceScopeProvider;" />
       <node id="1295540478823930930" at="36,0,55,0" concept="2" trace="getScopeProvider#()Ljetbrains/mps/smodel/runtime/ReferenceScopeProvider;" />
       <node id="1295540478825812466" at="55,6,75,6" concept="3" />
+      <node id="1295540478827355625" at="75,6,95,6" concept="3" />
       <node id="1295540478823930930" at="34,90,55,6" concept="3" />
-      <node id="1295540478823930929" at="33,0,81,0" concept="2" trace="getSpecifiedReferences#()Ljava/util/Map;" />
+      <node id="1295540478823930929" at="33,0,102,0" concept="2" trace="getSpecifiedReferences#()Ljava/util/Map;" />
       <scope id="1295540478823930929" at="29,35,30,34" />
       <scope id="1295540478823930930" at="41,63,42,127" />
       <scope id="1295540478825812466" at="62,63,63,127" />
+      <scope id="1295540478827355625" at="82,63,83,127" />
       <scope id="1295540478823930929" at="29,0,32,0" />
       <scope id="1295540478823930930" at="40,0,44,0" />
       <scope id="1295540478825812466" at="61,0,65,0" />
+      <scope id="1295540478827355625" at="81,0,85,0" />
       <scope id="1295540478825812466" at="66,80,71,152">
         <var name="parentNode" id="1295540478825814057" />
         <var name="states" id="1295540478825814066" />
+      </scope>
+      <scope id="1295540478827355625" at="86,80,91,54">
+        <var name="events" id="1295540478827368114" />
+        <var name="parentNode" id="1295540478827368105" />
       </scope>
       <scope id="1295540478823930930" at="45,80,51,154">
         <var name="parentNode" id="1295540478823976057" />
@@ -69,26 +89,34 @@
       <scope id="1295540478825812466" at="65,0,73,0">
         <var name="_context" id="1295540478825812466" />
       </scope>
+      <scope id="1295540478827355625" at="85,0,93,0">
+        <var name="_context" id="1295540478827355625" />
+      </scope>
       <scope id="1295540478823930930" at="44,0,53,0">
         <var name="_context" id="1295540478823930930" />
       </scope>
       <scope id="1295540478825812466" at="59,56,73,10" />
+      <scope id="1295540478827355625" at="79,56,93,10" />
       <scope id="1295540478823930930" at="38,56,53,10" />
       <scope id="1295540478825812466" at="57,0,75,0" />
+      <scope id="1295540478827355625" at="77,0,95,0" />
       <scope id="1295540478823930930" at="36,0,55,0" />
-      <scope id="1295540478823930929" at="34,90,79,22">
+      <scope id="1295540478823930929" at="34,90,100,22">
         <var name="d0" id="1295540478823930930" />
         <var name="d1" id="1295540478825812466" />
+        <var name="d2" id="1295540478827355625" />
         <var name="references" id="1295540478823930929" />
       </scope>
-      <scope id="1295540478823930929" at="33,0,81,0" />
-      <unit id="1295540478823930929" at="89,0,94,0" name="StateMachine.constraints.Transition_Constraints$LINKS" />
-      <unit id="1295540478823930929" at="82,0,88,0" name="StateMachine.constraints.Transition_Constraints$CONCEPTS" />
+      <scope id="1295540478823930929" at="33,0,102,0" />
+      <unit id="1295540478823930929" at="103,0,109,0" name="StateMachine.constraints.Transition_Constraints$CONCEPTS" />
+      <unit id="1295540478823930929" at="110,0,117,0" name="StateMachine.constraints.Transition_Constraints$LINKS" />
       <unit id="1295540478825812466" at="60,19,73,9" name="StateMachine.constraints.Transition_Constraints$2$1" />
+      <unit id="1295540478827355625" at="80,19,93,9" name="StateMachine.constraints.Transition_Constraints$3$1" />
       <unit id="1295540478823930930" at="39,19,53,9" name="StateMachine.constraints.Transition_Constraints$1$1" />
       <unit id="1295540478825812466" at="56,48,75,5" name="StateMachine.constraints.Transition_Constraints$2" />
+      <unit id="1295540478827355625" at="76,48,95,5" name="StateMachine.constraints.Transition_Constraints$3" />
       <unit id="1295540478823930930" at="35,48,55,5" name="StateMachine.constraints.Transition_Constraints$1" />
-      <unit id="1295540478823930929" at="28,0,95,0" name="StateMachine.constraints.Transition_Constraints" />
+      <unit id="1295540478823930929" at="28,0,118,0" name="StateMachine.constraints.Transition_Constraints" />
     </file>
   </root>
 </debug-info>

@@ -12,7 +12,6 @@
       </concept>
       <concept id="1295540478815285237" name="StateMachine.structure.Event" flags="ng" index="2u5w36" />
       <concept id="1295540478815285242" name="StateMachine.structure.Transition" flags="ng" index="2u5w39">
-        <property id="1295540478815285243" name="guard" index="2u5w38" />
         <reference id="1295540478815285264" name="fromState" index="2u5xWz" />
         <reference id="1295540478815285275" name="event" index="2u5xWC" />
         <reference id="1295540478815285272" name="toState" index="2u5xWF" />
@@ -80,7 +79,7 @@
         <node concept="2u5w39" id="17UFNeg_pu0" role="2u5xWp">
           <ref role="2u5xWz" node="17UFNeg2$iJ" resolve="s2" />
           <ref role="2u5xWF" node="17UFNeg1KXF" resolve="f1" />
-          <ref role="2u5xWC" node="17UFNeg1KXI" resolve="e1" />
+          <ref role="2u5xWC" node="17UFNeg1L0b" resolve="e2" />
         </node>
       </node>
     </node>
@@ -101,25 +100,24 @@
       <ref role="2u5xWF" node="17UFNeg0XWE" resolve="State1 " />
       <ref role="2u5xWC" node="17UFNeg0XWU" resolve="event1" />
     </node>
-    <node concept="2u5w39" id="17UFNeg1KX3" role="2u5xWp">
-      <property role="2u5w38" value="constraint" />
+    <node concept="2u5w39" id="17UFNeg_pu9" role="2u5xWp">
+      <ref role="2u5xWz" node="17UFNeg1KYB" resolve="State4" />
+      <ref role="2u5xWF" node="17UFNegpkYT" resolve="finish" />
+      <ref role="2u5xWC" node="17UFNeg1KYO" resolve="event33" />
+    </node>
+    <node concept="2u5w39" id="17UFNegCssE" role="2u5xWp">
       <ref role="2u5xWz" node="17UFNeg0XWE" resolve="State1 " />
       <ref role="2u5xWF" node="17UFNeg0XWO" resolve="State2" />
       <ref role="2u5xWC" node="17UFNeg0XWW" resolve="event2" />
     </node>
-    <node concept="2u5w39" id="17UFNeg1KXc" role="2u5xWp">
-      <ref role="2u5xWz" node="17UFNeg0XWO" resolve="State2" />
-      <ref role="2u5xWF" node="17UFNeg1KXw" resolve="State 3" />
-      <ref role="2u5xWC" node="17UFNeg1KYO" resolve="event33" />
-    </node>
-    <node concept="2u5w39" id="17UFNeg_pu4" role="2u5xWp">
+    <node concept="2u5w39" id="17UFNegDdou" role="2u5xWp">
       <ref role="2u5xWz" node="17UFNeg1KXw" resolve="State 3" />
       <ref role="2u5xWF" node="17UFNeg1KYB" resolve="State4" />
       <ref role="2u5xWC" node="17UFNeg0XWU" resolve="event1" />
     </node>
-    <node concept="2u5w39" id="17UFNeg_pu9" role="2u5xWp">
-      <ref role="2u5xWz" node="17UFNeg1KYB" resolve="State4" />
-      <ref role="2u5xWF" node="17UFNegpkYT" resolve="finish" />
+    <node concept="2u5w39" id="17UFNegDdoz" role="2u5xWp">
+      <ref role="2u5xWF" node="17UFNeg1KXw" resolve="State 3" />
+      <ref role="2u5xWz" node="17UFNeg0XWO" resolve="State2" />
       <ref role="2u5xWC" node="17UFNeg1KYO" resolve="event33" />
     </node>
   </node>
