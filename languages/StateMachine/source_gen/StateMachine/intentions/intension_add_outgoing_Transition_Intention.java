@@ -12,14 +12,8 @@ import org.jetbrains.mps.openapi.model.SNode;
 import jetbrains.mps.openapi.editor.EditorContext;
 import java.util.Collections;
 import jetbrains.mps.intentions.AbstractIntentionExecutable;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
-import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
-import jetbrains.mps.internal.collections.runtime.ListSequence;
+import StateMachine.behavior.State__BehaviorDescriptor;
 import jetbrains.mps.openapi.intentions.IntentionDescriptor;
-import org.jetbrains.mps.openapi.language.SReferenceLink;
-import org.jetbrains.mps.openapi.language.SContainmentLink;
 
 public final class intension_add_outgoing_Transition_Intention extends AbstractIntentionDescriptor implements IntentionFactory {
   private Collection<IntentionExecutable> myCachedExecutable;
@@ -55,12 +49,7 @@ public final class intension_add_outgoing_Transition_Intention extends AbstractI
 
     @Override
     public void execute(final SNode node, final EditorContext editorContext) {
-      SNode parentNode = (SNode) SNodeOperations.getParent(node);
-
-      SNode outTransition = SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fecaffaL, "StateMachine.structure.Transition"));
-      SLinkOperations.setTarget(outTransition, LINKS.fromState$IrMm, node);
-
-      ListSequence.fromList(SLinkOperations.getChildren(parentNode, LINKS.transitions$1BDl)).addElement(outTransition);
+      State__BehaviorDescriptor.addNewTransiton_id17UFNegG6YB.invoke(node, ((boolean) true));
     }
 
     @Override
@@ -72,8 +61,7 @@ public final class intension_add_outgoing_Transition_Intention extends AbstractI
     }
 
     private boolean isApplicableToNode(final SNode node, final EditorContext editorContext) {
-      SNode parentNode = (SNode) SNodeOperations.getParent(node);
-      return !(ListSequence.fromList(SLinkOperations.getChildren(parentNode, LINKS.transitions$1BDl)).any((it) -> SLinkOperations.getTarget(it, LINKS.fromState$IrMm) == node));
+      return !((boolean) State__BehaviorDescriptor.hasOutgoingTransition_id17UFNegF2JG.invoke(node));
     }
 
 
@@ -82,10 +70,5 @@ public final class intension_add_outgoing_Transition_Intention extends AbstractI
       return intension_add_outgoing_Transition_Intention.this;
     }
 
-  }
-
-  private static final class LINKS {
-    /*package*/ static final SReferenceLink fromState$IrMm = MetaAdapterFactory.getReferenceLink(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fecaffaL, 0x11faaf338fecb010L, "fromState");
-    /*package*/ static final SContainmentLink transitions$1BDl = MetaAdapterFactory.getContainmentLink(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68595L, 0x11faaf338fecb02aL, "transitions");
   }
 }

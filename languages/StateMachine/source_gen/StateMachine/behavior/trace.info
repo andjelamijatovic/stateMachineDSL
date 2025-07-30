@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<debug-info version="2">
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1082485599095:jetbrains.mps.baseLanguage.structure.BlockStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123140:jetbrains.mps.baseLanguage.structure.ConstructorDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123155:jetbrains.mps.baseLanguage.structure.ExpressionStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123159:jetbrains.mps.baseLanguage.structure.IfStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123165:jetbrains.mps.baseLanguage.structure.InstanceMethodDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242864:jetbrains.mps.baseLanguage.structure.LocalVariableDeclarationStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242878:jetbrains.mps.baseLanguage.structure.ReturnStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123157:jetbrains.mps.baseLanguage.structure.Statement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070462154015:jetbrains.mps.baseLanguage.structure.StaticFieldDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1081236700938:jetbrains.mps.baseLanguage.structure.StaticMethodDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1163670490218:jetbrains.mps.baseLanguage.structure.SwitchStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1164991038168:jetbrains.mps.baseLanguage.structure.ThrowStatement" />
+  <root>
+    <file name="BehaviorAspectDescriptor.java">
+      <unit at="14,0,32,0" name="StateMachine.behavior.BehaviorAspectDescriptor" />
+    </file>
+  </root>
+  <root nodeRef="r:be04b6c4-e0c7-495a-8f63-1c62dd12f155(StateMachine.behavior)/1295540478827782826">
+    <file name="State__BehaviorDescriptor.java">
+      <node id="1295540478827782826" at="27,0,28,0" concept="8" trace="CONCEPT" />
+      <node id="1295540478827782826" at="29,0,30,0" concept="8" trace="hasIncomingTransition_id17UFNegEQaX" />
+      <node id="1295540478827782826" at="30,0,31,0" concept="8" trace="hasOutgoingTransition_id17UFNegF2JG" />
+      <node id="1295540478827782826" at="31,0,32,0" concept="8" trace="addNewTransiton_id17UFNegG6YB" />
+      <node id="1295540478827782826" at="33,0,34,0" concept="8" trace="BH_METHODS" />
+      <node id="1295540478827799693" at="38,101,39,71" concept="5" />
+      <node id="1295540478827802338" at="39,71,40,177" concept="6" />
+      <node id="1295540478827834701" at="42,101,43,71" concept="5" />
+      <node id="1295540478827837312" at="43,71,44,179" concept="6" />
+      <node id="1295540478828122636" at="46,100,47,71" concept="5" />
+      <node id="1295540478828132695" at="47,71,48,0" concept="7" />
+      <node id="1295540478827169414" at="48,0,49,187" concept="5" />
+      <node id="1295540478828138523" at="50,15,51,80" concept="2" />
+      <node id="1295540478828154157" at="52,12,53,78" concept="2" />
+      <node id="1295540478828137973" at="54,5,55,0" concept="7" />
+      <node id="1295540478828157632" at="55,0,56,114" concept="2" />
+      <node id="1295540478827782826" at="63,114,64,21" concept="2" />
+      <node id="1295540478827782826" at="68,114,69,49" concept="5" />
+      <node id="1295540478827782826" at="70,26,71,56" concept="11" />
+      <node id="1295540478827782826" at="74,13,75,73" concept="6" />
+      <node id="1295540478827782826" at="76,13,77,73" concept="6" />
+      <node id="1295540478827782826" at="78,13,79,81" concept="2" />
+      <node id="1295540478827782826" at="79,81,80,20" concept="6" />
+      <node id="1295540478827782826" at="81,14,82,58" concept="11" />
+      <node id="1295540478827782826" at="87,128,88,49" concept="5" />
+      <node id="1295540478827782826" at="89,26,90,56" concept="11" />
+      <node id="1295540478827782826" at="93,14,94,58" concept="11" />
+      <node id="1295540478827782826" at="100,48,101,22" concept="6" />
+      <node id="1295540478827782826" at="106,40,107,19" concept="6" />
+      <node id="1295540478827782826" at="111,0,112,0" concept="8" trace="transitions$1BDl" />
+      <node id="1295540478827782826" at="112,0,113,0" concept="8" trace="toState$Iy_N" />
+      <node id="1295540478827782826" at="113,0,114,0" concept="8" trace="fromState$IrMm" />
+      <node id="1295540478827782826" at="35,0,37,0" concept="9" trace="___init___#(Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="1295540478828154086" at="52,10,54,5" concept="0" />
+      <node id="1295540478827782826" at="59,0,61,0" concept="1" trace="State__BehaviorDescriptor#()V" />
+      <node id="1295540478827782826" at="69,49,72,5" concept="3" />
+      <node id="1295540478827782826" at="88,49,91,5" concept="3" />
+      <node id="1295540478827782826" at="38,0,42,0" concept="9" trace="hasIncomingTransition_id17UFNegEQaX#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="1295540478827782826" at="42,0,46,0" concept="9" trace="hasOutgoingTransition_id17UFNegF2JG#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="1295540478827782826" at="62,0,66,0" concept="4" trace="initNode#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/core/aspects/behaviour/api/SConstructor;[Ljava/lang/Object;)V" />
+      <node id="1295540478827782826" at="91,5,95,5" concept="10" />
+      <node id="1295540478828138224" at="49,187,54,5" concept="3" />
+      <node id="1295540478827782826" at="98,0,103,0" concept="4" trace="getDeclaredMethods#()Ljava/util/List;" />
+      <node id="1295540478827782826" at="104,0,109,0" concept="4" trace="getConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="1295540478827782826" at="72,5,83,5" concept="10" />
+      <node id="1295540478827782826" at="86,0,97,0" concept="4" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
+      <node id="1295540478827782826" at="46,0,58,0" concept="9" trace="addNewTransiton_id17UFNegG6YB#(Lorg/jetbrains/mps/openapi/model/SNode;Z)V" />
+      <node id="1295540478827782826" at="67,0,85,0" concept="4" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
+      <scope id="1295540478827782826" at="35,63,35,63" />
+      <scope id="1295540478827782826" at="59,43,59,43" />
+      <scope id="1295540478828138226" at="50,15,51,80" />
+      <scope id="1295540478828154087" at="52,12,53,78" />
+      <scope id="1295540478827782826" at="63,114,64,21" />
+      <scope id="1295540478827782826" at="70,26,71,56" />
+      <scope id="1295540478827782826" at="74,13,75,73" />
+      <scope id="1295540478827782826" at="76,13,77,73" />
+      <scope id="1295540478827782826" at="81,14,82,58" />
+      <scope id="1295540478827782826" at="89,26,90,56" />
+      <scope id="1295540478827782826" at="93,14,94,58" />
+      <scope id="1295540478827782826" at="100,48,101,22" />
+      <scope id="1295540478827782826" at="106,40,107,19" />
+      <scope id="1295540478827782826" at="35,0,37,0">
+        <var name="__thisNode__" id="1295540478827782826" />
+      </scope>
+      <scope id="1295540478827782848" at="38,101,40,177">
+        <var name="parentNode" id="1295540478827799696" />
+      </scope>
+      <scope id="1295540478827834351" at="42,101,44,179">
+        <var name="parentNode" id="1295540478827834704" />
+      </scope>
+      <scope id="1295540478827782826" at="59,0,61,0" />
+      <scope id="1295540478827782826" at="78,13,80,20" />
+      <scope id="1295540478827782826" at="38,0,42,0">
+        <var name="__thisNode__" id="1295540478827782826" />
+      </scope>
+      <scope id="1295540478827782826" at="42,0,46,0">
+        <var name="__thisNode__" id="1295540478827782826" />
+      </scope>
+      <scope id="1295540478827782826" at="62,0,66,0">
+        <var name="constructor" id="1295540478827782826" />
+        <var name="node" id="1295540478827782826" />
+        <var name="parameters" id="1295540478827782826" />
+      </scope>
+      <scope id="1295540478827782826" at="98,0,103,0" />
+      <scope id="1295540478827782826" at="104,0,109,0" />
+      <scope id="1295540478827782826" at="87,128,95,5">
+        <var name="methodIndex" id="1295540478827782826" />
+      </scope>
+      <scope id="1295540478828113834" at="46,100,56,114">
+        <var name="parentNode" id="1295540478828122637" />
+        <var name="transition" id="1295540478827169415" />
+      </scope>
+      <scope id="1295540478827782826" at="86,0,97,0">
+        <var name="concept" id="1295540478827782826" />
+        <var name="method" id="1295540478827782826" />
+        <var name="parameters" id="1295540478827782826" />
+      </scope>
+      <scope id="1295540478827782826" at="46,0,58,0">
+        <var name="__thisNode__" id="1295540478827782826" />
+        <var name="flag" id="1295540478828147845" />
+      </scope>
+      <scope id="1295540478827782826" at="68,114,83,5">
+        <var name="methodIndex" id="1295540478827782826" />
+      </scope>
+      <scope id="1295540478827782826" at="67,0,85,0">
+        <var name="method" id="1295540478827782826" />
+        <var name="node" id="1295540478827782826" />
+        <var name="parameters" id="1295540478827782826" />
+      </scope>
+      <unit id="1295540478827782826" at="110,0,115,0" name="StateMachine.behavior.State__BehaviorDescriptor$LINKS" />
+      <unit id="1295540478827782826" at="26,0,116,0" name="StateMachine.behavior.State__BehaviorDescriptor" />
+    </file>
+  </root>
+</debug-info>
+
