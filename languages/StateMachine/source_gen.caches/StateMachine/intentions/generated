@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<product version="3" modelHash="-d7ys4anr7y839dyyzj7f11ey7f5yzlb">
+<product version="3" modelHash="-3jyw276fbjyb3gy9wxf1xanjj3wgbpl">
   <files names="IntentionsDescriptor.java:intension_add_incoming_Transition_Intention.java:intension_add_outgoing_Transition_Intention.java:intension_invert_Transitions_Intention.java" />
 </product>
 

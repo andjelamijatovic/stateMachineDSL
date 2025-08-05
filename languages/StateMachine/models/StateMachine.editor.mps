@@ -401,7 +401,7 @@
     </node>
   </node>
   <node concept="24kQdi" id="17UFNefWFRu">
-    <ref role="1XX52x" to="222h:17UFNefWoU8" resolve="Substate" />
+    <ref role="1XX52x" to="222h:17UFNefWoU8" resolve="CompositState" />
     <node concept="3EZMnI" id="17UFNegirJF" role="2wV5jI">
       <node concept="3EZMnI" id="17UFNefWFRF" role="3EZMnx">
         <node concept="VPXOz" id="17UFNegkrG_" role="3F10Kt">

@@ -22,17 +22,17 @@ public class EditorAspectDescriptorImpl extends EditorAspectDescriptorBase {
       case 1:
         return Collections.<ConceptEditor>singletonList(new Activity_Editor());
       case 2:
-        return Collections.<ConceptEditor>singletonList(new Event_Editor());
+        return Collections.<ConceptEditor>singletonList(new CompositState_Editor());
       case 3:
-        return Collections.<ConceptEditor>singletonList(new FinalState_Editor());
+        return Collections.<ConceptEditor>singletonList(new Event_Editor());
       case 4:
-        return Collections.<ConceptEditor>singletonList(new InitialState_Editor());
+        return Collections.<ConceptEditor>singletonList(new FinalState_Editor());
       case 5:
-        return Collections.<ConceptEditor>singletonList(new State_Editor());
+        return Collections.<ConceptEditor>singletonList(new InitialState_Editor());
       case 6:
-        return Collections.<ConceptEditor>singletonList(new StateMachine_Editor());
+        return Collections.<ConceptEditor>singletonList(new State_Editor());
       case 7:
-        return Collections.<ConceptEditor>singletonList(new Substate_Editor());
+        return Collections.<ConceptEditor>singletonList(new StateMachine_Editor());
       case 8:
         return Collections.<ConceptEditor>singletonList(new Transition_Editor());
       default:
@@ -42,5 +42,5 @@ public class EditorAspectDescriptorImpl extends EditorAspectDescriptorBase {
 
 
 
-  private static final ConceptSwitchIndex conceptIndex = new ConceptSwitchIndexBuilder().put(MetaIdFactory.conceptId(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe6859dL), MetaIdFactory.conceptId(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe685a0L), MetaIdFactory.conceptId(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fecaff5L), MetaIdFactory.conceptId(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe69803L), MetaIdFactory.conceptId(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68e7cL), MetaIdFactory.conceptId(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68599L), MetaIdFactory.conceptId(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68595L), MetaIdFactory.conceptId(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338ff18e88L), MetaIdFactory.conceptId(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fecaffaL)).seal();
+  private static final ConceptSwitchIndex conceptIndex = new ConceptSwitchIndexBuilder().put(MetaIdFactory.conceptId(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe6859dL), MetaIdFactory.conceptId(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe685a0L), MetaIdFactory.conceptId(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338ff18e88L), MetaIdFactory.conceptId(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fecaff5L), MetaIdFactory.conceptId(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe69803L), MetaIdFactory.conceptId(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68e7cL), MetaIdFactory.conceptId(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68599L), MetaIdFactory.conceptId(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68595L), MetaIdFactory.conceptId(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fecaffaL)).seal();
 }

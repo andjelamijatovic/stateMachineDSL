@@ -219,7 +219,7 @@
       </scope>
     </file>
     <file name="check_in_and_out_transition_of_BaseState_NonTypesystemRule.java">
-      <node id="1295540478826103396" at="27,143,28,13" concept="7" />
+      <node id="1295540478826103396" at="27,148,28,13" concept="7" />
       <node id="1295540478826103398" at="29,5,30,0" concept="8" />
       <node id="1295540478826103445" at="30,0,31,71" concept="6" />
       <node id="1295540478826108509" at="32,29,33,13" concept="7" />
@@ -233,7 +233,7 @@
       <node id="1295540478826091470" at="47,50,48,33" concept="7" />
       <node id="1295540478826091470" at="50,68,51,102" concept="7" />
       <node id="1295540478826091470" at="53,30,54,17" concept="7" />
-      <node id="1295540478826091470" at="58,0,59,0" concept="9" trace="Substate$ua" />
+      <node id="1295540478826091470" at="58,0,59,0" concept="9" trace="CompositState$ua" />
       <node id="1295540478826091470" at="59,0,60,0" concept="9" trace="State$HY" />
       <node id="1295540478826091470" at="60,0,61,0" concept="9" trace="BaseState$sQ" />
       <node id="1295540478826091470" at="64,0,65,0" concept="9" trace="transitions$1BDl" />
@@ -249,7 +249,7 @@
       <node id="1295540478826166937" at="38,0,44,5" concept="4" />
       <node id="1295540478826091470" at="26,0,47,0" concept="5" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
       <scope id="1295540478826091470" at="24,71,24,71" />
-      <scope id="1295540478826092769" at="27,143,28,13" />
+      <scope id="1295540478826092769" at="27,148,28,13" />
       <scope id="1295540478826107410" at="32,29,33,13" />
       <scope id="1295540478826091470" at="47,50,48,33" />
       <scope id="1295540478826091470" at="50,68,51,102" />

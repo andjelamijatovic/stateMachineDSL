@@ -2150,18 +2150,18 @@
     </file>
   </root>
   <root nodeRef="r:d97b0123-e379-4571-acad-3193fea9bd61(StateMachine.editor)/1295540478815682014">
-    <file name="Substate_Editor.java">
-      <node id="1295540478815682014" at="11,79,12,74" concept="6" />
+    <file name="CompositState_Editor.java">
+      <node id="1295540478815682014" at="11,79,12,79" concept="6" />
       <node id="1295540478815682014" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="1295540478815682014" at="11,79,12,74" />
+      <scope id="1295540478815682014" at="11,79,12,79" />
       <scope id="1295540478815682014" at="11,0,14,0">
         <var name="editorContext" id="1295540478815682014" />
         <var name="node" id="1295540478815682014" />
       </scope>
-      <unit id="1295540478815682014" at="10,0,15,0" name="StateMachine.editor.Substate_Editor" />
+      <unit id="1295540478815682014" at="10,0,15,0" name="StateMachine.editor.CompositState_Editor" />
     </file>
-    <file name="Substate_EditorBuilder_a.java">
-      <node id="1295540478815682014" at="57,88,58,19" concept="9" />
+    <file name="CompositState_EditorBuilder_a.java">
+      <node id="1295540478815682014" at="57,93,58,19" concept="9" />
       <node id="1295540478815682014" at="58,19,59,18" concept="1" />
       <node id="1295540478815682014" at="64,26,65,18" concept="6" />
       <node id="1295540478815682014" at="68,39,69,32" concept="6" />
@@ -2766,7 +2766,7 @@
       <node id="1295540478817746599" at="1004,0,1007,0" concept="4" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="1295540478817746599" at="1007,0,1010,0" concept="4" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
       <node id="1295540478817746599" at="1051,98,1054,11" concept="3" />
-      <node id="1295540478815682014" at="57,0,61,0" concept="0" trace="Substate_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="1295540478815682014" at="57,0,61,0" concept="0" trace="CompositState_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="1295540478815682030" at="119,0,123,0" concept="4" trace="createIndentCell_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1295540478815682031" at="123,0,127,0" concept="4" trace="createIndentCell_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1295540478815682032" at="127,0,131,0" concept="4" trace="createIndentCell_2#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -2783,7 +2783,7 @@
       <node id="1295540478816596650" at="536,0,540,0" concept="4" trace="createIndentCell_10#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1295540478817328974" at="562,0,566,0" concept="4" trace="createIndentCell_11#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1295540478815682014" at="588,63,592,5" concept="3" />
-      <node id="1295540478817328996" at="639,0,643,0" concept="0" trace="statesListHandler_fclqx9_a0a0b01a0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
+      <node id="1295540478817328996" at="639,0,643,0" concept="0" trace="statesListHandler_gva6lo_a0a0b01a0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="1295540478817328996" at="644,0,648,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="1295540478817328996" at="677,99,681,11" concept="3" />
       <node id="1295540478817328996" at="683,97,687,11" concept="3" />
@@ -2792,7 +2792,7 @@
       <node id="1295540478816699997" at="718,0,722,0" concept="4" trace="createIndentCell_13#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1295540478817746264" at="738,0,742,0" concept="4" trace="createIndentCell_14#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1295540478815682014" at="763,63,767,5" concept="3" />
-      <node id="1295540478817746283" at="814,0,818,0" concept="0" trace="eventsListHandler_fclqx9_a0a0b21a0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
+      <node id="1295540478817746283" at="814,0,818,0" concept="0" trace="eventsListHandler_gva6lo_a0a0b21a0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="1295540478817746283" at="819,0,823,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="1295540478817746283" at="852,99,856,11" concept="3" />
       <node id="1295540478817746283" at="858,97,862,11" concept="3" />
@@ -2801,7 +2801,7 @@
       <node id="1295540478816700416" at="899,0,903,0" concept="4" trace="createIndentCell_16#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1295540478817746580" at="919,0,923,0" concept="4" trace="createIndentCell_17#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1295540478815682014" at="944,63,948,5" concept="3" />
-      <node id="1295540478817746599" at="995,0,999,0" concept="0" trace="transitionsListHandler_fclqx9_a0a0b51a0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
+      <node id="1295540478817746599" at="995,0,999,0" concept="0" trace="transitionsListHandler_gva6lo_a0a0b51a0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="1295540478817746599" at="1000,0,1004,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="1295540478817746599" at="1033,99,1037,11" concept="3" />
       <node id="1295540478817746599" at="1039,97,1043,11" concept="3" />
@@ -2954,7 +2954,7 @@
       <scope id="1295540478817746599" at="1007,50,1008,38" />
       <scope id="1295540478817746599" at="1025,19,1026,44" />
       <scope id="1295540478817746599" at="1052,36,1053,93" />
-      <scope id="1295540478815682014" at="57,88,59,18" />
+      <scope id="1295540478815682014" at="57,93,59,18" />
       <scope id="1295540478815682030" at="119,43,121,22">
         <var name="editorCell" id="1295540478815682030" />
       </scope>
@@ -3513,25 +3513,25 @@
       <scope id="1295540478815682014" at="207,0,235,0" />
       <scope id="1295540478815682014" at="299,0,327,0" />
       <scope id="1295540478815682014" at="391,0,419,0" />
-      <unit id="1295540478815682014" at="1072,0,1075,0" name="StateMachine.editor.Substate_EditorBuilder_a$PROPS" />
-      <unit id="1295540478815682014" at="209,42,217,5" name="StateMachine.editor.Substate_EditorBuilder_a$1" />
-      <unit id="1295540478815682014" at="301,42,309,5" name="StateMachine.editor.Substate_EditorBuilder_a$2" />
-      <unit id="1295540478815682014" at="393,42,401,5" name="StateMachine.editor.Substate_EditorBuilder_a$3" />
-      <unit id="1295540478815682014" at="577,40,585,5" name="StateMachine.editor.Substate_EditorBuilder_a$4" />
-      <unit id="1295540478815682014" at="752,40,760,5" name="StateMachine.editor.Substate_EditorBuilder_a$5" />
-      <unit id="1295540478815682014" at="933,40,941,5" name="StateMachine.editor.Substate_EditorBuilder_a$6" />
-      <unit id="1295540478815682014" at="1076,0,1084,0" name="StateMachine.editor.Substate_EditorBuilder_a$CONCEPTS" />
-      <unit id="1295540478815682014" at="1085,0,1094,0" name="StateMachine.editor.Substate_EditorBuilder_a$LINKS" />
-      <unit id="1295540478815682046" at="235,0,278,0" name="StateMachine.editor.Substate_EditorBuilder_a$Inline_Builder0" />
-      <unit id="1295540478815682054" at="327,0,370,0" name="StateMachine.editor.Substate_EditorBuilder_a$Inline_Builder1" />
-      <unit id="1295540478815682062" at="419,0,462,0" name="StateMachine.editor.Substate_EditorBuilder_a$Inline_Builder2" />
-      <unit id="1295540478817328996" at="635,0,702,0" name="StateMachine.editor.Substate_EditorBuilder_a$Inline_Builder3$statesListHandler_fclqx9_a0a0b01a0" />
-      <unit id="1295540478817746283" at="810,0,877,0" name="StateMachine.editor.Substate_EditorBuilder_a$Inline_Builder4$eventsListHandler_fclqx9_a0a0b21a0" />
-      <unit id="1295540478817746599" at="991,0,1058,0" name="StateMachine.editor.Substate_EditorBuilder_a$Inline_Builder5$transitionsListHandler_fclqx9_a0a0b51a0" />
-      <unit id="1295540478817328996" at="601,0,703,0" name="StateMachine.editor.Substate_EditorBuilder_a$Inline_Builder3" />
-      <unit id="1295540478817746283" at="776,0,878,0" name="StateMachine.editor.Substate_EditorBuilder_a$Inline_Builder4" />
-      <unit id="1295540478817746599" at="957,0,1059,0" name="StateMachine.editor.Substate_EditorBuilder_a$Inline_Builder5" />
-      <unit id="1295540478815682014" at="53,0,1095,0" name="StateMachine.editor.Substate_EditorBuilder_a" />
+      <unit id="1295540478815682014" at="1072,0,1075,0" name="StateMachine.editor.CompositState_EditorBuilder_a$PROPS" />
+      <unit id="1295540478815682014" at="209,42,217,5" name="StateMachine.editor.CompositState_EditorBuilder_a$1" />
+      <unit id="1295540478815682014" at="301,42,309,5" name="StateMachine.editor.CompositState_EditorBuilder_a$2" />
+      <unit id="1295540478815682014" at="393,42,401,5" name="StateMachine.editor.CompositState_EditorBuilder_a$3" />
+      <unit id="1295540478815682014" at="577,40,585,5" name="StateMachine.editor.CompositState_EditorBuilder_a$4" />
+      <unit id="1295540478815682014" at="752,40,760,5" name="StateMachine.editor.CompositState_EditorBuilder_a$5" />
+      <unit id="1295540478815682014" at="933,40,941,5" name="StateMachine.editor.CompositState_EditorBuilder_a$6" />
+      <unit id="1295540478815682014" at="1076,0,1084,0" name="StateMachine.editor.CompositState_EditorBuilder_a$CONCEPTS" />
+      <unit id="1295540478815682014" at="1085,0,1094,0" name="StateMachine.editor.CompositState_EditorBuilder_a$LINKS" />
+      <unit id="1295540478815682046" at="235,0,278,0" name="StateMachine.editor.CompositState_EditorBuilder_a$Inline_Builder0" />
+      <unit id="1295540478815682054" at="327,0,370,0" name="StateMachine.editor.CompositState_EditorBuilder_a$Inline_Builder1" />
+      <unit id="1295540478815682062" at="419,0,462,0" name="StateMachine.editor.CompositState_EditorBuilder_a$Inline_Builder2" />
+      <unit id="1295540478817328996" at="635,0,702,0" name="StateMachine.editor.CompositState_EditorBuilder_a$Inline_Builder3$statesListHandler_gva6lo_a0a0b01a0" />
+      <unit id="1295540478817746283" at="810,0,877,0" name="StateMachine.editor.CompositState_EditorBuilder_a$Inline_Builder4$eventsListHandler_gva6lo_a0a0b21a0" />
+      <unit id="1295540478817746599" at="991,0,1058,0" name="StateMachine.editor.CompositState_EditorBuilder_a$Inline_Builder5$transitionsListHandler_gva6lo_a0a0b51a0" />
+      <unit id="1295540478817328996" at="601,0,703,0" name="StateMachine.editor.CompositState_EditorBuilder_a$Inline_Builder3" />
+      <unit id="1295540478817746283" at="776,0,878,0" name="StateMachine.editor.CompositState_EditorBuilder_a$Inline_Builder4" />
+      <unit id="1295540478817746599" at="957,0,1059,0" name="StateMachine.editor.CompositState_EditorBuilder_a$Inline_Builder5" />
+      <unit id="1295540478815682014" at="53,0,1095,0" name="StateMachine.editor.CompositState_EditorBuilder_a" />
     </file>
   </root>
 </debug-info>

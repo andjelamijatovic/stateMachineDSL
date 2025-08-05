@@ -7,7 +7,7 @@
   <imports />
   <registry>
     <language id="df53c98a-d8f0-4786-87d1-f93090f26eed" name="StateMachine">
-      <concept id="1295540478815604360" name="StateMachine.structure.Substate" flags="ng" index="2u2M6V">
+      <concept id="1295540478815604360" name="StateMachine.structure.CompositState" flags="ng" index="2u2M6V">
         <child id="1295540478815604362" name="region" index="2u2M6T" />
       </concept>
       <concept id="1295540478815285237" name="StateMachine.structure.Event" flags="ng" index="2u5w36" />
@@ -40,13 +40,13 @@
       <property role="TrG5h" value="finish" />
     </node>
     <node concept="2u72EE" id="17UFNeg0XWE" role="2u72Eu">
-      <property role="TrG5h" value="State1 " />
+      <property role="TrG5h" value="State1" />
     </node>
     <node concept="2u72EE" id="17UFNeg0XWO" role="2u72Eu">
       <property role="TrG5h" value="State2" />
     </node>
     <node concept="2u2M6V" id="17UFNeg1KXw" role="2u72Eu">
-      <property role="TrG5h" value="State 3" />
+      <property role="TrG5h" value="State3" />
       <node concept="2u72EA" id="17UFNeg1KXB" role="2u2M6T">
         <node concept="2u73sK" id="17UFNeg1KXF" role="2u72Eu">
           <property role="TrG5h" value="f1" />

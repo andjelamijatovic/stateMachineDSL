@@ -460,7 +460,7 @@
                 </node>
                 <node concept="1mIQ4w" id="17UFNeg$s5h" role="2OqNvi">
                   <node concept="chp4Y" id="17UFNeg$s6g" role="cj9EA">
-                    <ref role="cht4Q" to="222h:17UFNefWoU8" resolve="Substate" />
+                    <ref role="cht4Q" to="222h:17UFNefWoU8" resolve="CompositState" />
                   </node>
                 </node>
               </node>

@@ -1000,7 +1000,7 @@
                   <node concept="1mIQ4w" id="4n" role="2OqNvi">
                     <uo k="s:originTrace" v="n:1295540478826103121" />
                     <node concept="chp4Y" id="4o" role="cj9EA">
-                      <ref role="cht4Q" to="222h:17UFNefWoU8" resolve="Substate" />
+                      <ref role="cht4Q" to="222h:17UFNefWoU8" resolve="CompositState" />
                       <uo k="s:originTrace" v="n:1295540478826103184" />
                     </node>
                   </node>

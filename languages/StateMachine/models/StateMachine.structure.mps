@@ -163,7 +163,7 @@
   </node>
   <node concept="1TIwiD" id="17UFNefWoU8">
     <property role="EcuMT" value="1295540478815604360" />
-    <property role="TrG5h" value="Substate" />
+    <property role="TrG5h" value="CompositState" />
     <ref role="1TJDcQ" node="17UFNefTCmp" resolve="State" />
     <node concept="1TJgyj" id="17UFNefWoUa" role="1TKVEi">
       <property role="IQ2ns" value="1295540478815604362" />

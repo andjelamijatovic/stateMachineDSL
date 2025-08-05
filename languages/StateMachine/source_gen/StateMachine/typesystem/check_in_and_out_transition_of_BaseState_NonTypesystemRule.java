@@ -24,7 +24,7 @@ public class check_in_and_out_transition_of_BaseState_NonTypesystemRule extends 
   public check_in_and_out_transition_of_BaseState_NonTypesystemRule() {
   }
   public void applyRule(final SNode currentState, final TypeCheckingContext typeCheckingContext, IsApplicableStatus status) {
-    if (!(SNodeOperations.isInstanceOf(currentState, CONCEPTS.State$HY) || SNodeOperations.isInstanceOf(currentState, CONCEPTS.Substate$ua))) {
+    if (!(SNodeOperations.isInstanceOf(currentState, CONCEPTS.State$HY) || SNodeOperations.isInstanceOf(currentState, CONCEPTS.CompositState$ua))) {
       return;
     }
 
@@ -55,7 +55,7 @@ public class check_in_and_out_transition_of_BaseState_NonTypesystemRule extends 
   }
 
   private static final class CONCEPTS {
-    /*package*/ static final SConcept Substate$ua = MetaAdapterFactory.getConcept(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338ff18e88L, "StateMachine.structure.Substate");
+    /*package*/ static final SConcept CompositState$ua = MetaAdapterFactory.getConcept(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338ff18e88L, "StateMachine.structure.CompositState");
     /*package*/ static final SConcept State$HY = MetaAdapterFactory.getConcept(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338fe68599L, "StateMachine.structure.State");
     /*package*/ static final SConcept BaseState$sQ = MetaAdapterFactory.getConcept(0xdf53c98ad8f04786L, 0x87d1f93090f26eedL, 0x11faaf338ff44fe6L, "StateMachine.structure.BaseState");
   }

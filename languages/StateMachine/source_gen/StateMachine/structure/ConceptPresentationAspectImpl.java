@@ -12,12 +12,12 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   private ConceptPresentation props_Action;
   private ConceptPresentation props_Activity;
   private ConceptPresentation props_BaseState;
+  private ConceptPresentation props_CompositState;
   private ConceptPresentation props_Event;
   private ConceptPresentation props_FinalState;
   private ConceptPresentation props_InitialState;
   private ConceptPresentation props_State;
   private ConceptPresentation props_StateMachine;
-  private ConceptPresentation props_Substate;
   private ConceptPresentation props_Transition;
 
   @Override
@@ -45,6 +45,13 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_BaseState = cpb.create();
         }
         return props_BaseState;
+      case LanguageConceptSwitch.CompositState:
+        if (props_CompositState == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.presentationByName();
+          props_CompositState = cpb.create();
+        }
+        return props_CompositState;
       case LanguageConceptSwitch.Event:
         if (props_Event == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
@@ -80,13 +87,6 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_StateMachine = cpb.create();
         }
         return props_StateMachine;
-      case LanguageConceptSwitch.Substate:
-        if (props_Substate == null) {
-          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
-          cpb.presentationByName();
-          props_Substate = cpb.create();
-        }
-        return props_Substate;
       case LanguageConceptSwitch.Transition:
         if (props_Transition == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
